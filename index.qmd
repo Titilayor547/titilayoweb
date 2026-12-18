@@ -1,0 +1,124 @@
+---
+title: "Titilayo Tajudeen"
+subtitle: "Geospatial data scientist · PhD Candidate, Center for Geospatial Analytics, NC State University"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:tttajude@ncsu.edu
+    - icon: github
+      text: GitHub
+      href: https://github.com/Titilayor547
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/titilayo-tajudeen
+    - icon: twitter-x
+      text: X
+      href: https://x.com/Titilayor547
+---
+
+<span class="status-pill">Defending March 2027 · Open to roles in geospatial data science, remote sensing & coastal change research</span>
+
+I use **satellite and airborne remote sensing, LiDAR, field data, and machine learning** to measure and forecast how landscapes change. My dissertation looks at **coastal forested wetland retreat under current and projected sea level rise and climate change** in North Carolina. It asks where ghost forests are spreading, how fast the marsh–forest boundary is moving inland, and how saltwater intrusion and climate extremes affect tree growth.
+
+I like building full pipelines. That means multi-sensor preprocessing and cloud removal, deep learning classification, spatial statistics, uncertainty-aware prediction, and finally maps and dashboards that people can actually use.
+
+## Research interests
+
+- **Geospatial AI (GeoAI)** for environmental monitoring and conservation
+- **Coastal & wetland ecology**: ghost forests, marsh migration, saltwater intrusion
+- **Forest biometrics & LiDAR** for structure, biomass, carbon, and growth
+- **Remote sensing & GIS** with hyperspectral, multispectral, and UAV imagery
+
+## Education
+
+- **PhD, Geospatial Analytics**, North Carolina State University. Expected 2027
+- **MS, Forestry**, North Carolina State University. Field data and mobile LiDAR to estimate biomass and carbon in a forested wetland
+- **BS, Geography & Planning**, Lagos State University, Nigeria
+
+## Certifications
+
+- FAA Part 107 Remote Pilot
+- AUVSI Trusted Operator
+
+## Beyond research
+
+When I'm not mapping forests, you'll find me on the water, making things by hand, or exploring somewhere new. I also enjoy meeting people and watching movies.
+
+<!-- HOW TO ADD PHOTOS: save the photo in images/life/, then replace a card's placeholder block
+     (from ":::{.photo-slot}" to its closing ":::") with:  ![](images/life/kayak-1.jpg)
+     To add more cards, copy a whole ":::{.hobby-card}" block. Pages (1, 2, 3...) are added automatically,
+     3 cards per page (change data-per-page below). -->
+
+::: {.paged data-per-page="3"}
+::: {.hobby-grid}
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/kayak-1.jpg</span>
+:::
+**Kayaking**<br>Add a line about your kayaking.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/swimming-1.jpg</span>
+:::
+**Swimming**<br>Add a line about where you swim.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/knitted-bag.jpg</span>
+:::
+**Knitting**<br>A bag I knitted by hand.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/place-1.jpg</span>
+:::
+**Place name, State/Country**<br>A line about this trip.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/place-2.jpg</span>
+:::
+**Place name, State/Country**<br>A line about this trip.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/place-3.jpg</span>
+:::
+**Place name, State/Country**<br>A line about this trip.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/kayak-2.jpg</span>
+:::
+**More kayaking**<br>Add a line about this paddle.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/place-4.jpg</span>
+:::
+**Place name, State/Country**<br>A line about this trip.
+:::
+
+::: {.hobby-card}
+::: {.photo-slot}
+<span class="slot-file">images/life/place-5.jpg</span>
+:::
+**Place name, State/Country**<br>A line about this trip.
+:::
+
+:::
+:::

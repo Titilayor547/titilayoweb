@@ -1,0 +1,26 @@
+---
+title: "Talks & Posters"
+---
+
+## Conference presentations
+
+::: {.timeline}
+- [Dec 2026]{.when} **Poster** on coastal forest retreat. *AGU Annual Meeting (AGU26)*
+- [2026]{.when} **Poster**. *NC State 19th Annual Graduate Student Research Symposium* · [Event](https://grad.ncsu.edu)
+- [Apr 2025]{.when} **Poster**: "How is climate change reshaping coastal forests?" *IALE-North America*, Raleigh, NC
+- [2024]{.when} **Poster**. *IALE-North America Annual Meeting* and *6th Geoscience Alliance Conference (GA-6)* · [IALE](https://www.ialena.org) · [GA-6](https://www.geosciencealliance.org/ga-6-conference)
+- [Mar 2024]{.when} **Talk**: "Individual bald cypress knee modeling from mobile LiDAR." *CNR Graduate Research Symposium*, NC State, Raleigh
+- [Oct 2023]{.when} **Talk**: "Individual bald cypress knee modeling from mobile LiDAR." *Society of American Foresters National Convention*, Sacramento, CA
+- [Mar 2023]{.when} **Three Minute Thesis**. *CNR Annual Graduate Symposium*, NC State
+- [Nov 2019]{.when} **Paper**: Climate change and food crop production in Lagos. *3rd Annual International Conference on Africa in the Competitive 21st Century*
+:::
+
+## Poster gallery
+
+<!-- To add a poster: save the image in images/posters/ and add a line like:
+![AGU26 poster](images/posters/agu26.jpg){.lightbox}
+-->
+
+::: {.photo-placeholder}
+Poster images go here: SAF 2023 / CNR 2024, IALE 2024 / GA-6, NC State 2026, and AGU26.
+:::

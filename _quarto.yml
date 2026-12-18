@@ -1,0 +1,66 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+    - files/
+    - images/favicon.svg
+    - images/apple-touch-icon.png
+    - images/favicon-512.png
+    - images/logo.png
+
+website:
+  title: "Titilayo Tajudeen"
+  description: "Geospatial data scientist and PhD candidate studying how coastal forests respond to sea level rise and climate change."
+  site-url: "https://www.titilayo-tajudeen.com"
+  favicon: images/favicon-32.png
+  open-graph: true
+  page-navigation: false
+  navbar:
+    left:
+      - text: About
+        href: index.qmd
+      - text: Research
+        menu:
+          - text: Projects
+            href: research.qmd
+          - text: Publications
+            href: publications.qmd
+          - text: Talks & Posters
+            href: talks.qmd
+          - text: Maps & Dashboards
+            href: visualization.qmd
+          - text: GIS Portfolio
+            href: gis-portfolio.qmd
+      - text: Field & Drone Work
+        href: field-drone.qmd
+      - text: Outreach
+        href: outreach.qmd
+      - text: Awards & News
+        href: awards.qmd
+    right:
+      # To add your CV: put the PDF at files/Tajudeen_CV.pdf, then remove the "#" from the next two lines.
+      # - text: CV
+      #   href: files/Tajudeen_CV.pdf
+      - icon: github
+        href: https://github.com/Titilayor547
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/titilayo-tajudeen
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:tttajude@ncsu.edu
+        aria-label: Email
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    include-in-header: _head.html
+    include-after-body:
+      - _footer.html
+      - _dyk.html
+      - _pager.html
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    lightbox: true

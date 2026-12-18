@@ -1,0 +1,63 @@
+---
+title: "GIS Portfolio"
+subtitle: "Spatial analysis and cartography beyond my remote sensing research."
+---
+
+My dissertation leans on remote sensing, but much of my toolkit is classic GIS: vector and raster analysis, suitability modeling, geocoding, census data, and map design. I mostly work in **ArcGIS Pro**, and I automate workflows with **ArcPy**.
+
+## Applied GIS project
+
+::: {.card-grid}
+::: {.pcard}
+### Timber sale suitability assessment
+In collaborative research with the **USDA Forest Service**, I built ArcGIS Pro analyses and automated ArcPy workflows to assess suitability for timber sales.
+
+::: {.tags}
+[ArcGIS Pro]{.tag} [ArcPy]{.tag} [Suitability modeling]{.tag}
+:::
+:::
+:::
+
+## GIS 520: Spatial Problem Solving (NC State)
+
+A graduate course on solving spatial problems with geospatial technologies: combining data from many formats, running advanced analyses, and presenting results so they support decisions. [See the full course portfolio →](https://sites.google.com/ncsu.edu/tajudeen/home)
+
+<!-- To show a map thumbnail on a card: export the map as a .jpg into images/gis/, then add this line at the top of that card:
+![](images/gis/suitability.jpg) -->
+
+::: {.card-grid}
+::: {.pcard}
+### Geospatial data issues
+**Geocoding** addresses into mappable points, and integrating **AutoCAD** engineering drawings into GIS.
+
+[Geocoding](https://sites.google.com/ncsu.edu/tajudeen/part-i-geospatial-data-issues/geocoding) · [AutoCAD integration](https://sites.google.com/ncsu.edu/tajudeen/part-i-geospatial-data-issues/autocad-integration)
+:::
+
+::: {.pcard}
+### Vector analysis
+Data cardinality and table relationships, linear referencing, spatial pattern and cluster analysis, and working with census data.
+
+[Data cardinality](https://sites.google.com/ncsu.edu/tajudeen/part-ii-spatial-problem-solving-with-vector-data/data-cardinality) · [Linear referencing](https://sites.google.com/ncsu.edu/tajudeen/part-ii-spatial-problem-solving-with-vector-data/linear-referencing) · [Pattern analysis](https://sites.google.com/ncsu.edu/tajudeen/part-ii-spatial-problem-solving-with-vector-data/pattern-analysis) · [Cluster analysis](https://sites.google.com/ncsu.edu/tajudeen/part-ii-spatial-problem-solving-with-vector-data/cluster-analysis) · [Census data](https://sites.google.com/ncsu.edu/tajudeen/part-ii-spatial-problem-solving-with-vector-data/census-data)
+:::
+
+::: {.pcard}
+### Raster analysis
+Weighted suitability modeling, site suitability analysis, and image classification.
+
+[Suitability modeling](https://sites.google.com/ncsu.edu/tajudeen/part-iii-spatial-problem-solving-with-raster-data/suitability-modeling) · [Site suitability](https://sites.google.com/ncsu.edu/tajudeen/part-iii-spatial-problem-solving-with-raster-data/site-suitability-analysis) · [Image classification](https://sites.google.com/ncsu.edu/tajudeen/part-iii-spatial-problem-solving-with-raster-data/image-classification)
+:::
+:::
+
+## Map gallery
+
+::: {.gallery}
+::: {.photo-slot}
+**Map:** Site suitability result<br><span class="slot-file">images/gis/site-suitability.jpg</span>
+:::
+::: {.photo-slot}
+**Map:** Cluster / hot spot analysis<br><span class="slot-file">images/gis/cluster-analysis.jpg</span>
+:::
+::: {.photo-slot}
+**Map:** Image classification<br><span class="slot-file">images/gis/image-classification.jpg</span>
+:::
+:::

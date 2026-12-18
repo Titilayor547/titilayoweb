@@ -1,0 +1,32 @@
+---
+title: "Outreach & Leadership"
+subtitle: "Science communication, volunteering, and building community."
+---
+
+## Science communication & volunteering
+
+::: {.timeline}
+- [2025–2026]{.when} **Web Manager & Application Reviewer**, ComSciCon-Triangle 2026. I help run the regional science communication workshop for graduate students. I manage the website and review applications.
+- [2024–2026]{.when} **Volunteer**, Forest Regen Climate Initiative
+- [2026–2027]{.when} **Mentor**, Women in GIS 1:1 Mentorship Program
+:::
+
+## Leadership & community
+
+::: {.timeline}
+- [2026]{.when} **Small Pack Co-leader**, International Graduate Student Orientation, NC State. I guide new international graduate students through their first weeks.
+- [Current]{.when} **PhD Student Representative**, Geospatial Graduate Student Organization, NC State
+- [Current]{.when} **Welfare Officer**, Nigerian Student Association, NC State
+:::
+
+<!-- Add photos from outreach events: put them in images/outreach/ and replace the placeholder below with
+![Caption](images/outreach/comscicon-2026.jpg){group="outreach"} -->
+
+::: {.gallery}
+::: {.photo-slot}
+**Photo:** ComSciCon-Triangle event<br><span class="slot-file">images/outreach/comscicon-2026.jpg</span>
+:::
+::: {.photo-slot}
+**Photo:** International orientation / volunteering<br><span class="slot-file">images/outreach/orientation-2026.jpg</span>
+:::
+:::

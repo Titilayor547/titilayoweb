@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Simplified mark from the Titilayo logo: mountain, pines, river -->
+  <circle cx="32" cy="32" r="31" fill="#00470f"/>
+  <!-- mountain (light green) with snow cap -->
+  <path d="M12 42 L33 11 L54 42 Z" fill="#7fb38a"/>
+  <path d="M33 11 L39.5 20.5 L36 19 L33 22 L30 19 L26.5 20.5 Z" fill="#ffffff"/>
+  <!-- tall pine, left -->
+  <path d="M21 13 L26.5 22 L24 22 L29 30 L26 30 L31 39 L11 39 L16 30 L13 30 L18 22 L15.5 22 Z" fill="#ffffff"/>
+  <rect x="19.6" y="38.5" width="2.8" height="4" fill="#ffffff"/>
+  <!-- smaller pine, right -->
+  <path d="M45 21 L49.5 28 L47.5 28 L51.5 34.5 L49 34.5 L53 41 L37 41 L41 34.5 L38.5 34.5 L42.5 28 L40.5 28 Z" fill="#ffffff"/>
+  <!-- ground -->
+  <rect x="9" y="41.5" width="46" height="3" rx="1.5" fill="#ffffff"/>
+  <!-- river -->
+  <path d="M19 49.5 C26 46.5, 36 52.5, 45 48.5" stroke="#ffffff" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M25 55 C30 53.5, 35 56.5, 40 54.5" stroke="#ffffff" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

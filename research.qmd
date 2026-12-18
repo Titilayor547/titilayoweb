@@ -1,0 +1,76 @@
+---
+title: "Research"
+subtitle: "How coastal forests respond to sea level rise and climate change, from pixels to policy-relevant projections."
+---
+
+My PhD projects together form one picture of coastal change in North Carolina. I map where forests are dying, measure how fast the marsh edge is moving inland, and look at what drives declining tree growth in the forests that remain.
+
+::: {.card-grid}
+
+::: {.pcard}
+### Mapping ghost forests with deep learning
+Ghost forests are stands of dead trees left behind as saltwater pushes inland. I built a patch-based convolutional neural network (CNN) that maps forest loss from **Landsat and Sentinel-2** time series across North Carolina's Albemarle-Pamlico Peninsula. The maps show the peninsula **lost 21% of its coastal forest (about 64,220 ha) between 1985 and 2021**, and that the loss **sped up after 2010**.
+
+<span class="meta">Published in *PLOS ONE* (2026). [Paper](https://doi.org/10.1371/journal.pone.0357346) · [Press release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)</span>
+
+::: {.tags}
+[TensorFlow]{.tag} [CNN]{.tag} [Landsat]{.tag} [Sentinel-2]{.tag} [Time series]{.tag}
+:::
+:::
+
+::: {.pcard}
+### Predicting marsh retreat under future sea level rise
+I measure how far the marsh–forest boundary moved between 1985 and 2022 along shore-normal transects, using a method adapted from DSAS. I then model retreat rates from climate and sea level drivers with **Random Forest and GPBoost** (Gaussian process boosting). The models give uncertainty estimates and project future boundaries under SSP2-4.5 and SSP5-8.5 climate scenarios.
+
+<span class="meta">Manuscript submitted to *Landscape Ecology*.</span>
+
+::: {.tags}
+[GPBoost]{.tag} [Random Forest]{.tag} [Uncertainty]{.tag} [CMIP6 / LOCA2]{.tag} [Spatial stats]{.tag}
+:::
+:::
+
+::: {.pcard}
+### Saltwater intrusion & tree growth
+I combine salinity records from USGS, STORET, NPS, and RTI into one analysis-ready dataset. From it I compute metrics for episodic saltwater intrusion events, such as duration, peak salinity, and time between events, then interpolate them across the landscape. GAMs relate salinity, precipitation, and their interaction to tree growth rates.
+
+::: {.tags}
+[Data harmonization]{.tag} [IDW / kriging]{.tag} [GAMs]{.tag} [Python & R]{.tag}
+:::
+:::
+
+::: {.pcard}
+### LiDAR-derived tree growth in planted forests
+With an industry partner, I use repeat LiDAR canopy height models to detect individual trees, delineate crowns, and estimate tree-level growth rates. The goal is to find where productivity is declining along the coast. I also use spatial models (MGWR, geographically weighted random forests, mixed-effects models) to see how the drivers vary across stands.
+
+::: {.tags}
+[LiDAR]{.tag} [CHM]{.tag} [lidR / terra]{.tag} [rasterio / scikit-image]{.tag} [MGWR]{.tag}
+:::
+:::
+
+::: {.pcard}
+### Carbon in old-growth bald cypress knees (MS)
+I used **mobile LiDAR** point clouds to model individual bald cypress knees and estimate how much carbon they store in an old-growth forested wetland.
+
+<span class="meta">Published in *Frontiers in Forests and Global Change* (2025). [Paper](https://doi.org/10.3389/ffgc.2025.1427376) · [Code & data](https://github.com/Titilayor547/Knee_Data)</span>
+
+::: {.tags}
+[Mobile LiDAR]{.tag} [Point clouds]{.tag} [Biomass & carbon]{.tag}
+:::
+:::
+
+::: {.pcard}
+### Forest loss & ghost forest dashboard
+An interactive Streamlit app for exploring forest loss and ghost forest expansion along the North Carolina coast.
+
+<span class="meta">[Open the dashboard →](https://forestloss-n-ghostforest-dashboard.streamlit.app/)</span>
+
+::: {.tags}
+[Streamlit]{.tag} [Python]{.tag} [Web mapping]{.tag}
+:::
+:::
+
+:::
+
+## Skills & tools
+
+**Languages:** Python, R &nbsp;·&nbsp; **ML:** PyTorch, TensorFlow/Keras, scikit-learn, GPBoost (CNNs, transfer learning, vision transformers) &nbsp;·&nbsp; **Geospatial:** GDAL, rasterio, GeoPandas, terra, sf, lidR, ArcGIS Pro & ArcPy &nbsp;·&nbsp; **Remote sensing:** Landsat, Sentinel-2, PlanetScope, RapidEye, hyperspectral, UAV, mobile & airborne LiDAR, Agisoft Metashape &nbsp;·&nbsp; **Climate data:** CMIP6 / LOCA2, Daymet, NetCDF

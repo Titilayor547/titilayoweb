@@ -1,0 +1,63 @@
+<!-- "Did you know?" card. Shows on the home page only, once per visit.
+     To add or change facts, edit the FACTS list below (one fact per line, in quotes, ending with a comma). -->
+<div id="dyk" role="dialog" aria-live="polite" aria-label="Did you know?" hidden>
+  <button class="dyk-close" type="button" aria-label="Close">&times;</button>
+  <div class="dyk-head"><i class="bi bi-globe-americas"></i> Did you know?</div>
+  <div class="dyk-intro">Hi, I'm Titilayo. I study how coastal forests change, using satellites, drones and LiDAR. Here's something to learn while you're here:</div>
+  <div class="dyk-fact"></div>
+  <div class="dyk-actions">
+    <button class="dyk-next" type="button">Another fact</button>
+    <span class="dyk-count"></span>
+  </div>
+</div>
+<script>
+{
+  const FACTS = [
+    "Ghost forests are stands of dead trees killed by rising saltwater, and they are spreading along the US Atlantic coast. North Carolina's Albemarle-Pamlico Peninsula has some of the most dramatic examples.",
+    "Landsat satellites have imaged Earth continuously since 1972. That makes it the longest unbroken record of Earth's land surface from space.",
+    "A bald cypress in North Carolina's Black River is at least 2,624 years old, one of the oldest known trees in eastern North America.",
+    "On a Mercator map, Greenland looks about as big as Africa. In reality, Africa is roughly 14 times larger.",
+    "Earth isn't a perfect sphere. It's about 43 km (27 miles) wider at the equator than from pole to pole.",
+    "Healthy leaves reflect lots of near-infrared light, which our eyes can't see. Satellites use that glow (for example in NDVI) to measure plant health from space.",
+    "Your phone needs signals from at least four GPS satellites to find you: three to fix your position and one more to correct its clock.",
+    "Global average sea level has risen about 21–24 cm (8–9 inches) since 1880, and the rise is speeding up.",
+    "The first photo of Earth from space was taken in 1946, by a camera on a V-2 rocket launched from White Sands, New Mexico.",
+    "Airborne LiDAR can fire hundreds of thousands of laser pulses per second. Some slip through gaps in the canopy, so we can map the ground under a forest.",
+    "North Carolina's Albemarle-Pamlico Peninsula lost about 21% of its coastal forest between 1985 and 2021, and the loss sped up after 2010. I mapped it with deep learning and satellite imagery (PLOS ONE, 2026).",
+    "As sea level rises, salt marshes can migrate inland, turning forests into marsh. Measuring how fast that boundary moves is part of my PhD research.",
+    "The Sentinel-2 satellites photograph the same spot on Earth about every 5 days, with detail down to 10 meters.",
+    "North Carolina's Albemarle-Pamlico Sound is one of the largest estuary systems in the United States.",
+    "In the US, drone pilots flying under the FAA's Part 107 rules generally have to stay below 400 feet above the ground.",
+    "Coastal wetlands like salt marshes can keep carbon buried in their waterlogged soils for centuries or longer. This is often called 'blue carbon'.",
+    "Nigeria is Africa's most populous country, and Lagos is one of the largest cities on the continent."
+  ];
+
+  const isHome = /(^|\/)(index\.html)?$/.test(location.pathname);
+  const card = document.getElementById('dyk');
+  if (card && isHome) {
+    let seen = false;
+    try { seen = sessionStorage.getItem('dyk-seen') === '1'; } catch (e) {}
+    const factEl = card.querySelector('.dyk-fact');
+    const countEl = card.querySelector('.dyk-count');
+    const order = FACTS.map((_, i) => i).sort(() => Math.random() - 0.5);
+    let pos = 0;
+    const showFact = () => {
+      factEl.textContent = FACTS[order[pos]];
+      countEl.textContent = (pos + 1) + ' / ' + FACTS.length;
+    };
+    const close = () => {
+      card.classList.remove('show');
+      setTimeout(() => { card.hidden = true; }, 400);
+      try { sessionStorage.setItem('dyk-seen', '1'); } catch (e) {}
+    };
+    card.querySelector('.dyk-next').addEventListener('click', () => { pos = (pos + 1) % FACTS.length; showFact(); });
+    card.querySelector('.dyk-close').addEventListener('click', close);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !card.hidden) close(); });
+    if (!seen) {
+      showFact();
+      setTimeout(() => { card.hidden = false; requestAnimationFrame(() => card.classList.add('show')); }, 1500);
+      try { sessionStorage.setItem('dyk-seen', '1'); } catch (e) {}
+    }
+  }
+}
+</script>

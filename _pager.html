@@ -1,0 +1,36 @@
+<!-- Page buttons (1, 2, 3...) for any section marked {.paged}.
+     Items = the list items inside it, or the cards inside its grid. Set per-page with data-per-page="N". -->
+<script>
+{
+  document.querySelectorAll('.paged').forEach(box => {
+    const per = parseInt(box.dataset.perPage || '5', 10);
+    const holder = box.querySelector('ul') || box.querySelector('.hobby-grid, .gallery, .card-grid') || box;
+    const items = Array.from(holder.children);
+    const pages = Math.ceil(items.length / per);
+    if (pages < 2) return;
+    const nav = document.createElement('nav');
+    nav.className = 'pager';
+    nav.setAttribute('aria-label', 'Pages');
+    box.after(nav);
+    let heading = box.previousElementSibling;
+    while (heading && !/^H[1-4]$/.test(heading.tagName) && !heading.classList.contains('section')) heading = heading.previousElementSibling;
+    const show = (n, scroll) => {
+      items.forEach((el, i) => { el.hidden = Math.floor(i / per) !== n; });
+      nav.querySelectorAll('button').forEach((b, i) => {
+        b.classList.toggle('active', i === n);
+        b.setAttribute('aria-current', i === n ? 'page' : 'false');
+      });
+      if (scroll && heading) heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    };
+    for (let i = 0; i < pages; i++) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = i + 1;
+      b.setAttribute('aria-label', 'Page ' + (i + 1));
+      b.addEventListener('click', () => show(i, true));
+      nav.appendChild(b);
+    }
+    show(0, false);
+  });
+}
+</script>

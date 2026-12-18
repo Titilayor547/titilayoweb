@@ -1,0 +1,68 @@
+---
+title: "Field & Drone Work"
+subtitle: "Collecting data where the change is happening, on the ground and from the air."
+---
+
+<!--
+HOW TO ADD PHOTOS
+1. Put your photo in the matching folder (images/drone/ or images/fieldwork/).
+2. Replace a placeholder block (the lines from ":::{.photo-slot}" down to its closing ":::")
+   with one line like this:
+   ![Your caption here](images/drone/dix-park-1.jpg){group="dix-park"}
+   Photos with the same group open together in a click-to-enlarge slideshow.
+-->
+
+## Certified drone pilot
+
+::: {.cert-row}
+[FAA Part 107 Remote Pilot]{.cert} [AUVSI Trusted Operator]{.cert}
+:::
+
+I fly drones to collect high-resolution imagery and LiDAR for forest and landscape monitoring. I handle flight planning, sensor setup, the flights themselves, and processing the data afterward.
+
+## LiDAR flights: Weyerhaeuser internship
+
+In summer 2025 I was a remote sensing intern at Weyerhaeuser's forestry research center in Centralia, Washington. I flew drones carrying **LiDAR and hyperspectral sensors** to map where trees are and what they look like, and analyzed the data to support forest management decisions. I also helped with forest inventory and developed **deep learning and spectral analysis methods to classify tree species**.
+
+<span class="meta">[Read the internship spotlight →](https://cnr.ncsu.edu/geospatial/news/2025/08/21/summer-internship-spotlight-titilayo-tajudeen-weyerhaeuser-company/)</span>
+
+::: {.gallery}
+::: {.photo-slot}
+**Photo:** LiDAR module setup on the drone<br><span class="slot-file">images/drone/weyerhaeuser-lidar-setup.jpg</span>
+:::
+::: {.photo-slot}
+**Photo:** Me flying / assisting during a LiDAR flight<br><span class="slot-file">images/drone/weyerhaeuser-flight-1.jpg</span>
+:::
+::: {.photo-slot}
+**Photo:** In the field during flight operations<br><span class="slot-file">images/drone/weyerhaeuser-flight-2.jpg</span>
+:::
+:::
+
+## Aerial imagery: Dorothea Dix Park, Raleigh
+
+Drone photos I took over Dorothea Dix Park, plus photos of me flying.
+
+::: {.gallery}
+::: {.photo-slot}
+**Photo:** Me flying at Dix Park<br><span class="slot-file">images/drone/dix-park-flying.jpg</span>
+:::
+::: {.photo-slot}
+**Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-1.jpg</span>
+:::
+::: {.photo-slot}
+**Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-2.jpg</span>
+:::
+:::
+
+## Ghost forest fieldwork: North Carolina coastal plain
+
+Coastal ghost forests are stands of dead and dying trees. They are some of the most visible signs of sea level rise, rising salinity, and climate change. As saltwater moves inland, freshwater forests on the North Carolina coastal plain turn into standing dead snags surrounded by salt-tolerant shrubs, and eventually into marsh or open water.
+
+::: {.gallery}
+::: {.photo-slot}
+**Photo:** Standing dead trees among understory shrubs on the coastal plain<br><span class="slot-file">images/fieldwork/ghost-forest-1.jpg</span>
+:::
+::: {.photo-slot}
+**Photo:** A lone dead tree in open water, far from today's forest edge<br><span class="slot-file">images/fieldwork/ghost-forest-2.jpg</span>
+:::
+:::

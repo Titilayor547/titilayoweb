@@ -1,0 +1,30 @@
+---
+title: "Publications"
+---
+
+## Peer-reviewed articles
+
+::: {.pub}
+[Tajudeen, T. T.]{.me}, Ardón, M., Tulbure, M., & Martin, K. L. (2026). Mapping coastal forest retreat using convolutional neural networks and different satellite imagery. [PLOS ONE]{.venue}, 21(9), e0357346.
+[DOI](https://doi.org/10.1371/journal.pone.0357346) · [NC State news release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)
+:::
+
+::: {.pub}
+[Tajudeen, T. T.]{.me}, Rathbun, L. C., Ardón, M., & Mitasova, H. (2025). Carbon estimation of old-growth bald cypress knees using mobile LiDAR. [Frontiers in Forests and Global Change]{.venue}.
+[DOI](https://doi.org/10.3389/ffgc.2025.1427376) · [Code & data](https://github.com/Titilayor547/Knee_Data)
+:::
+
+::: {.pub}
+Brennan, V. L., Adeniyi, H., & [Tajudeen, T.]{.me} (2023). Listening for religion in Lagos: Preliminary reflections. [Journal of African Cultural Studies]{.venue}, 35(4), 373–391.
+:::
+
+::: {.pub}
+[Tajudeen, T. T.]{.me}, Omotayo, A., Ogundele, F. O., & Rathbun, L. C. (2022). The effect of climate change on food crop production in Lagos State. [Foods]{.venue}, 11(24), 3987.
+[DOI](https://doi.org/10.3390/foods11243987)
+:::
+
+## Under review
+
+::: {.pub}
+[Tajudeen, T. T.]{.me}, et al. Predicting marsh retreat rates under climate change and sea level rise projections, with uncertainty estimates. Submitted to [Landscape Ecology]{.venue}.
+:::

@@ -68,3 +68,7 @@ format:
     smooth-scroll: true
     link-external-newwindow: true
     lightbox: true
+    # Width of the main content column (Quarto's default is 800px).
+    grid:
+      body-width: 1040px
+      margin-width: 150px

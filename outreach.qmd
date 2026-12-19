@@ -6,9 +6,41 @@ subtitle: "Science communication, volunteering, and building community."
 ## Science communication & volunteering
 
 ::: {.timeline}
-- [2025–2026]{.when} **Web Manager & Application Reviewer**, ComSciCon-Triangle 2026. I help run the regional science communication workshop for graduate students. I manage the website and review applications.
+- [2025–2026]{.when} **Web Manager & Application Reviewer**, [ComSciCon-Triangle 2026](https://comscicon.org/chapter-workshops/comscicon-triangle-2026/). I help run the regional science communication workshop for graduate students. I manage the website and review applications.
+- [2025]{.when} **Participant**, ComSciCon-Triangle 2025, UNC Chapel Hill. [Read my reflections](https://cnr.ncsu.edu/geospatial/news/2025/02/12/learning-connecting-and-communicating-my-reflections-on-comscicon-triangle-2025/)
 - [2024–2026]{.when} **Volunteer**, Forest Regen Climate Initiative
+- [2024]{.when} **Volunteer**, STEM and Resource Fair for Students with Disabilities, Catalyst program, NC State
 - [2026–2027]{.when} **Mentor**, Women in GIS 1:1 Mentorship Program
+:::
+
+<!-- Photo rows below scroll sideways: use the arrows, or swipe on a phone. To add a photo, copy one image line. -->
+
+::: {.carousel}
+![ComSciCon-Triangle 2026: Day 1 schedule](images/outreach/comscicon-2026-schedule.jpg){group="scicomm"}
+
+![ComSciCon-Triangle 2026 participant materials](images/outreach/comscicon-2026-notebooks.jpg){group="scicomm"}
+
+![ComSciCon-Triangle 2026 workshop session](images/outreach/comscicon-2026-room.jpg){group="scicomm"}
+:::
+
+## Southeast CASC Global Change Research Fellowship
+
+As a 2023–2024 Global Change Research Fellow with the Southeast Climate Adaptation Science Center, I spent five days with the fellows cohort in workshops, discussions and field visits, and out on the water.
+
+::: {.carousel}
+![The Global Change Research Fellows cohort](images/outreach/secasc-fellows-4.jpg){group="secasc"}
+
+![Discussion with fellows](images/outreach/secasc-fellows-1.jpg){group="secasc"}
+
+![Field visit](images/outreach/secasc-fellows-5.jpg){group="secasc"}
+
+![Out on the water with the cohort](images/outreach/secasc-fellows-2.jpg){group="secasc"}
+
+![Kayaking during the program](images/outreach/secasc-fellows-3.jpg){group="secasc"}
+
+![Workshop session](images/outreach/secasc-fellows-6.jpg){group="secasc"}
+
+![Sharing ideas in a workshop](images/outreach/secasc-fellows-7.jpg){group="secasc"}
 :::
 
 ## Leadership & community
@@ -16,17 +48,14 @@ subtitle: "Science communication, volunteering, and building community."
 ::: {.timeline}
 - [2026]{.when} **Small Pack Co-leader**, International Graduate Student Orientation, NC State. I guide new international graduate students through their first weeks.
 - [Current]{.when} **PhD Student Representative**, Geospatial Graduate Student Organization, NC State
-- [Current]{.when} **Welfare Officer**, Nigerian Student Association, NC State
+- [2024–2025]{.when} **Welfare Officer**, Nigerian Student Association, NC State
+- [Nov 2023]{.when} **Planning committee**, "Translation of Science: From Research to Application and Adaptation," Southeast CASC Global Change Seminar. [Seminar summary](https://secasc.ncsu.edu/2023/11/20/global-change-seminar-summary-translation-of-science-from-research-to-application-and-adaptation/)
 :::
 
-<!-- Add photos from outreach events: put them in images/outreach/ and replace the placeholder below with
-![Caption](images/outreach/comscicon-2026.jpg){group="outreach"} -->
+::: {.carousel}
+![International Graduate Student Orientation, NC State](images/outreach/small-pack-orientation-1.jpg){group="leadership"}
 
-::: {.gallery}
-::: {.photo-slot}
-**Photo:** ComSciCon-Triangle event<br><span class="slot-file">images/outreach/comscicon-2026.jpg</span>
-:::
-::: {.photo-slot}
-**Photo:** International orientation / volunteering<br><span class="slot-file">images/outreach/orientation-2026.jpg</span>
-:::
+![Small Pack groups at orientation](images/outreach/small-pack-orientation-2.jpg){group="leadership"}
+
+![Volunteering at the STEM and Resource Fair for Students with Disabilities, Catalyst program, NC State (2024)](images/outreach/volunteering-kids-event.jpg){group="leadership"}
 :::

@@ -36,8 +36,8 @@ strong { color: #eef2f2; }
 
 .status-pill {
   display: inline-block; background: rgba(95,184,180,.12); color: #8fd3cf;
-  border: 1px solid rgba(95,184,180,.35); border-radius: 999px;
-  padding: .2rem .8rem; font-size: .9rem; font-weight: 500; margin: .3rem 0 1rem;
+  border: 1px solid rgba(95,184,180,.35); border-radius: 8px;
+  padding: .45rem .85rem; line-height: 1.45; font-size: .9rem; font-weight: 500; margin: .3rem 0 1rem;
 }
 
 /* project & item cards */
@@ -78,9 +78,9 @@ strong { color: #eef2f2; }
 }
 .site-footer .footer-inner {
   max-width: 1100px; margin: 0 auto; padding: 2.75rem 1.5rem 1.5rem;
-  display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem;
+  display: grid; grid-template-columns: 1.1fr 1fr 1.4fr; gap: 2.5rem;
 }
-@media (max-width: 640px) { .site-footer .footer-inner { grid-template-columns: 1fr; gap: 1.75rem; } }
+@media (max-width: 760px) { .site-footer .footer-inner { grid-template-columns: 1fr; gap: 1.75rem; } }
 .site-footer h4 {
   font-family: $headings-font-family; color: #efe6d2; font-size: 1.15rem;
   margin: 0 0 .9rem; border: 0;
@@ -161,3 +161,66 @@ strong { color: #eef2f2; }
 .hobby-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
 .hobby-card .photo-slot { width: 100%; aspect-ratio: 4 / 3; border-radius: 0; border-width: 0 0 1px 0; }
 .hobby-card p:has(img) { padding: 0; }
+
+/* images and video inside project cards */
+.pcard .card-media, .pcard video.card-media { width: 100%; border-radius: 8px; margin: .2rem 0 .8rem; display: block; background: #0a1114; }
+.pcard p:has(> img.card-media) { margin: 0; }
+.pcard figure { margin: 0; }
+
+.gallery video { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; background: #0a1114; }
+
+/* talks map */
+#talks-map { height: 460px; border-radius: 12px; border: 1px solid rgba(255,255,255,.1); margin: .5rem 0 1rem; background: #0a1114; }
+@media (max-width: 600px) { #talks-map { height: 340px; } }
+.leaflet-popup-content-wrapper, .leaflet-popup-tip { background: #142228; color: #d9dfe0; }
+.leaflet-popup-content { font-size: .9rem; line-height: 1.5; }
+.leaflet-popup-content strong { color: #efe6d2; }
+.leaflet-container a.leaflet-popup-close-button { color: #aebabd; }
+.poster-gallery img { object-fit: contain; background: #0a1114; }
+
+/* slides inside a project card (1, 2, 3...) */
+.card-slides { margin: .2rem 0 .3rem; }
+.card-slides > * { margin: 0; }
+.card-slides img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #0a1114; border-radius: 8px; display: block; }
+.card-slides figcaption { font-size: .82rem; color: #93a3a8; margin-top: .35rem; }
+.card-slides .photo-slot { aspect-ratio: 4 / 3; border-radius: 8px; }
+.card-slides + .pager { margin: .5rem 0 1rem; }
+.pcard .pager button { min-width: 2.5rem; height: 2.5rem; font-size: .9rem; }
+.pcard ul { padding-left: 1.1rem; margin-bottom: .6rem; }
+.pcard figure figcaption { font-size: .82rem; color: #93a3a8; margin-top: -.4rem; margin-bottom: .6rem; }
+
+.footer-brand .footer-logo { width: 170px; max-width: 60%; height: auto; display: block; margin-bottom: .8rem; }
+.footer-brand p { color: #7d8e93; font-size: .76rem; line-height: 1.55; letter-spacing: .01em; max-width: 18rem; margin: 0; }
+.site-footer li a { overflow-wrap: anywhere; }
+.gallery img { object-position: 50% 20%; }
+
+/* single-row photo strip */
+.gallery.strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); grid-template-columns: none; gap: .6rem; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: .4rem; }
+.gallery.strip > * { scroll-snap-align: start; min-width: 0; }
+.gallery.strip img { aspect-ratio: 1 / 1; }
+.gallery.strip figcaption { display: none; }
+.site-footer .email-tag { font-size: .72rem; color: #74c7c2; border: 1px solid rgba(95,184,180,.4); border-radius: 999px; padding: 0 .45rem; margin-left: .35rem; white-space: nowrap; }
+@media (max-width: 600px) { .gallery.strip { grid-auto-columns: 38%; } }
+
+/* ---- Photo carousel: 4 visible on wide screens, 3 on tablets, ~1.5 on phones.
+   Scroll with the arrow buttons, swipe, or the arrow keys. ---- */
+.carousel-wrap { position: relative; margin: 1.25rem 0 2rem; }
+.carousel { display: flex; gap: .7rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; -webkit-overflow-scrolling: touch; padding-bottom: .2rem; outline: none; }
+.carousel::-webkit-scrollbar { display: none; }
+.carousel > * { flex: 0 0 calc((100% - 3 * .7rem) / 4); scroll-snap-align: start; margin: 0; min-width: 0; }
+.carousel p, .carousel figure { margin: 0; }
+.carousel img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% 25%; border-radius: 10px; display: block; }
+.carousel figcaption { font-size: .8rem; color: #93a3a8; margin-top: .35rem; line-height: 1.3; }
+.carousel-btn { position: absolute; top: calc(50% - 1.2rem); transform: translateY(-50%); width: 2.4rem; height: 2.4rem; border-radius: 50%; border: 1px solid rgba(239,230,210,.35); background: rgba(14,23,27,.85); color: #efe6d2; font-size: 1.2rem; line-height: 1; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 2; transition: opacity .2s, background .2s; }
+.carousel-btn:hover { background: #5fb8b4; color: #0e171b; }
+.carousel-btn.prev { left: -.9rem; } .carousel-btn.next { right: -.9rem; }
+.carousel-btn[disabled] { opacity: 0; pointer-events: none; }
+.carousel-count { text-align: right; font-size: .8rem; color: #93a3a8; margin-top: .3rem; }
+@media (max-width: 900px) { .carousel > * { flex-basis: calc((100% - 2 * .7rem) / 3); } }
+@media (max-width: 600px) { .carousel > * { flex-basis: 62%; } .carousel-btn.prev { left: .2rem; } .carousel-btn.next { right: .2rem; } }
+
+/* Videos inside a carousel */
+.carousel video { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 10px; display: block; background: #0a1114; }
+/* GIS map gallery: show whole maps, not cropped */
+.map-gallery { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.map-gallery img { aspect-ratio: 16 / 10; object-fit: contain; background: #f4f1ea; padding: 4px; }

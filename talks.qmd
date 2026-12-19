@@ -1,26 +1,86 @@
 ---
 title: "Talks & Posters"
+subtitle: "Where I've shared my research, from Lagos to San Francisco."
 ---
+
+## Map
+
+Click a pin to see what I presented there.
+
+```{=html}
+<link rel="stylesheet" href="libs/leaflet/leaflet.css">
+<div id="talks-map" role="region" aria-label="Map of places where I have given talks and posters"></div>
+<script src="libs/leaflet/leaflet.js"></script>
+<script>
+{
+  // To add a place: copy one line below and change the coordinates, place name and talks.
+  const PLACES = [
+    { name: "San Francisco, CA", ll: [37.7840, -122.4010], talks: ["Dec 2026 · Poster, AGU26 Annual Meeting"] },
+    { name: "Greenville, SC", ll: [34.8526, -82.3940], talks: ["Jan 2026 · Poster, ApSAF Conference (TimberReach)"] },
+    { name: "Raleigh, NC", ll: [35.7847, -78.6821], talks: [
+        "2026 · Poster, NC State Graduate Student Research Symposium",
+        "Apr 2025 · Poster, IALE-North America Annual Meeting",
+        "2026 · Poster, CNR Graduate Research Symposium (2nd place, Natural Systems Track)",
+        "Mar 2024 · Talk, CNR Graduate Research Symposium",
+        "Mar 2023 · Three Minute Thesis, CNR Graduate Symposium"] },
+    { name: "Durham, NC (Duke University)", ll: [36.0014, -78.9382], talks: ["Apr 2025 · Poster, 6th Geoscience Alliance Conference (GA-6)"] },
+    { name: "Sacramento, CA", ll: [38.5816, -121.4944], talks: ["Oct 2023 · Talk, Society of American Foresters National Convention"] },
+    { name: "Lagos, Nigeria", ll: [6.5244, 3.3792], talks: ["Nov 2019 · Paper, 3rd International Conference on Africa in the Competitive 21st Century"] }
+  ];
+  const el = document.getElementById('talks-map');
+  if (el && window.L) {
+    const map = L.map(el, { scrollWheelZoom: false, worldCopyJump: true });
+    // Street basemap from OpenStreetMap (free to use with the credit line below).
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    const pts = PLACES.map(p => {
+      L.circleMarker(p.ll, { radius: 8, color: '#efe6d2', weight: 2, fillColor: '#5fb8b4', fillOpacity: .95 })
+        .bindPopup('<strong>' + esc(p.name) + '</strong><br>' + p.talks.map(esc).join('<br>'))
+        .bindTooltip(esc(p.name)).addTo(map);
+      return p.ll;
+    });
+    map.fitBounds(pts, { padding: [30, 30] });
+  } else if (el) {
+    el.innerHTML = '<p class="meta" style="padding:1rem">The map could not load. The full list is below.</p>';
+  }
+}
+</script>
+```
 
 ## Conference presentations
 
 ::: {.timeline}
-- [Dec 2026]{.when} **Poster** on coastal forest retreat. *AGU Annual Meeting (AGU26)*
-- [2026]{.when} **Poster**. *NC State 19th Annual Graduate Student Research Symposium* · [Event](https://grad.ncsu.edu)
-- [Apr 2025]{.when} **Poster**: "How is climate change reshaping coastal forests?" *IALE-North America*, Raleigh, NC
-- [2024]{.when} **Poster**. *IALE-North America Annual Meeting* and *6th Geoscience Alliance Conference (GA-6)* · [IALE](https://www.ialena.org) · [GA-6](https://www.geosciencealliance.org/ga-6-conference)
+- [Dec 2026]{.when} **Poster**: "Retreating Forests, Advancing Marshes: Predicting Coastal Forest Loss under Historical and Future Climate in NC, USA." *AGU Annual Meeting (AGU26)*, San Francisco, CA
+- [2026]{.when} **Poster**: "Coastal Forest Retreat under Current and Future Climate and Sea Level Rise Projections." *NC State 19th Annual Graduate Student Research Symposium*, Raleigh, NC
+- [2026]{.when} **Poster**. *CNR Graduate Research Symposium*, NC State, Raleigh. **2nd place**, Poster Competition (Natural Systems Track)
+- [Jan 2026]{.when} **Poster**: "TimberReach: Timber harvest site suitability analysis using historical data." *Appalachian Society of American Foresters (ApSAF) Conference*, Greenville, SC
+- [Apr 2025]{.when} **Poster**: "How is climate change reshaping coastal forests?" *IALE-North America Annual Meeting*, Raleigh, NC
+- [Apr 2025]{.when} **Poster**. *6th Geoscience Alliance Conference (GA-6)*, Duke University, Durham, NC
 - [Mar 2024]{.when} **Talk**: "Individual bald cypress knee modeling from mobile LiDAR." *CNR Graduate Research Symposium*, NC State, Raleigh
 - [Oct 2023]{.when} **Talk**: "Individual bald cypress knee modeling from mobile LiDAR." *Society of American Foresters National Convention*, Sacramento, CA
 - [Mar 2023]{.when} **Three Minute Thesis**. *CNR Annual Graduate Symposium*, NC State
-- [Nov 2019]{.when} **Paper**: Climate change and food crop production in Lagos. *3rd Annual International Conference on Africa in the Competitive 21st Century*
+- [Nov 2019]{.when} **Paper**: Climate change and food crop production in Lagos. *3rd Annual International Conference on Africa in the Competitive 21st Century*, Lagos, Nigeria
 :::
 
 ## Poster gallery
 
-<!-- To add a poster: save the image in images/posters/ and add a line like:
-![AGU26 poster](images/posters/agu26.jpg){.lightbox}
+Click a poster to see it full size.
+
+::: {.gallery .poster-gallery}
+<!-- AGU26 poster hidden until the paper is published. Remove the comment markers to show it.
+![AGU26 (2026): Retreating Forests, Advancing Marshes](images/posters/agu26-poster.jpg){group="posters"}
 -->
 
-::: {.photo-placeholder}
-Poster images go here: SAF 2023 / CNR 2024, IALE 2024 / GA-6, NC State 2026, and AGU26.
+![NC State Graduate Student Research Symposium (2026): Coastal Forest Retreat under Current and Future Climate](images/posters/nc-state-symposium-2026-poster.jpg){group="posters"}
+
+![ApSAF (2026): TimberReach, timber harvest site suitability](images/posters/apsaf-2026-timberreach-poster.jpg){group="posters"}
+
+![IALE-North America (2025): How is climate change reshaping coastal forests?](images/posters/iale-2025-poster.jpg){group="posters"}
+
+![Society of American Foresters (SAF) National Convention (2023): Individual Bald Cypress Knee Modeling using Mobile LiDAR](images/posters/saf-2023-bald-cypress-knee-poster.jpg){group="posters"}
+
+![Presenting my poster at the CNR Graduate Research Symposium, NC State](images/posters/cnr-symposium-presenting.jpg){group="posters"}
 :::

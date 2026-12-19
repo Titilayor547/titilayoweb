@@ -9,12 +9,21 @@ My PhD projects together form one picture of coastal change in North Carolina. I
 
 ::: {.pcard}
 ### Mapping ghost forests with deep learning
-Ghost forests are stands of dead trees left behind as saltwater pushes inland. I built a patch-based convolutional neural network (CNN) that maps forest loss from **Landsat and Sentinel-2** time series across North Carolina's Albemarle-Pamlico Peninsula. The maps show the peninsula **lost 21% of its coastal forest (about 64,220 ha) between 1985 and 2021**, and that the loss **sped up after 2010**.
+
+```{=html}
+<video class="card-media" src="images/fieldwork/ghost-forest.mp4" poster="images/fieldwork/ghost-forest-poster.jpg" autoplay loop muted playsinline aria-label="Video of a ghost forest on the North Carolina coast"></video>
+```
+
+Ghost forests are stands of dead trees left behind as saltwater pushes inland. I built a patch-based convolutional neural network (CNN) that maps forest, ghost forest, shrub, marsh, water and cultivated land from **Landsat and Sentinel-2** imagery across North Carolina's Albemarle-Pamlico Peninsula.
+
+**Phenology:** dead trees don't green up the way living trees do, so seasonal timing helps tell ghost forests apart from living forest. I smoothed NDVI time series (Savitzky–Golay filter), stacking three years to fill cloud gaps, and extracted six phenology metrics: start and length of the growing season, base NDVI, day of peak greenness, peak NDVI, and amplitude. I fed these to the model along with spectral and topographic inputs. Phenology and topography improved separation of the ghost forest class. Adding phenology raised Sentinel-2's accuracy but slightly lowered Landsat 8's (both significant, McNemar's test).
+
+**Results:** Sentinel-2 reached an F1 score of 96.3 versus 93.4 for Landsat in 2021. The maps show the peninsula **lost 21% of its coastal forest (about 64,220 ha) between 1985 and 2021**, with loss **speeding up after 2010**. Closeness to tidal channels, salinity, and relative sea level rise were the main drivers.
 
 <span class="meta">Published in *PLOS ONE* (2026). [Paper](https://doi.org/10.1371/journal.pone.0357346) · [Press release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)</span>
 
 ::: {.tags}
-[TensorFlow]{.tag} [CNN]{.tag} [Landsat]{.tag} [Sentinel-2]{.tag} [Time series]{.tag}
+[TensorFlow]{.tag} [CNN]{.tag} [Landsat]{.tag} [Sentinel-2]{.tag} [Phenology]{.tag} [Time series]{.tag}
 :::
 :::
 
@@ -49,7 +58,12 @@ With an industry partner, I use repeat LiDAR canopy height models to detect indi
 
 ::: {.pcard}
 ### Carbon in old-growth bald cypress knees (MS)
-I used **mobile LiDAR** point clouds to model individual bald cypress knees and estimate how much carbon they store in an old-growth forested wetland.
+
+![](images/research/bald-cypress-knee-model.jpg){.card-media fig-alt="LiDAR point cloud of a bald cypress knee modeled as a cone, a convex hull, and stacked slices at different heights"}
+
+I used **mobile LiDAR** point clouds to model individual bald cypress knees and estimate how much carbon they store in an old-growth forested wetland. I compared simple cone and convex-hull shapes with models built from thin horizontal slices of each knee.
+
+<span class="meta">Figure: Tajudeen et al. (2025), *Frontiers in Forests and Global Change*, CC BY 4.0.</span>
 
 <span class="meta">Published in *Frontiers in Forests and Global Change* (2025). [Paper](https://doi.org/10.3389/ffgc.2025.1427376) · [Code & data](https://github.com/Titilayor547/Knee_Data)</span>
 
@@ -66,6 +80,91 @@ An interactive Streamlit app for exploring forest loss and ghost forest expansio
 
 ::: {.tags}
 [Streamlit]{.tag} [Python]{.tag} [Web mapping]{.tag}
+:::
+:::
+
+:::
+
+## Other projects
+
+::: {.card-grid}
+
+::: {.pcard}
+### TimberReach: timber harvest site suitability (USDA Forest Service)
+
+![National Forests studied: Pacific Northwest (Region 6) and Southeast (Region 8)](images/research/timberreach-study-area.jpg){.card-media fig-alt="Map of the contiguous US with studied National Forests shaded green in the Pacific Northwest and orange in the Southeast"}
+
+Timber sales on National Forests sometimes get **no bids**, which delays harvests and adds costs. With the USDA Forest Service, I built a master spatial dataset from 20 years (2004–2024) of timber harvest and bid records, species and price data, FIA plot data, terrain, and distance to sawmills. Joining these sources took a lot of **data cleaning, spatial joins, and a workflow to reconcile records that didn't line up in space or time**. I analyzed timber and species prices, then fit statistical and **Random Forest** models for the Pacific Northwest and the Southeast to find what drives no-bid sales and where harvest sites are most suitable.
+
+<span class="meta">Poster at the Appalachian Society of American Foresters (ApSAF) conference, Greenville, SC, January 2026. [See the poster](talks.qmd#poster-gallery)</span>
+
+::: {.tags}
+[Data reconciliation]{.tag} [Spatial joins]{.tag} [Random Forest]{.tag} [Suitability modeling]{.tag} [ArcGIS Pro / ArcPy]{.tag}
+:::
+:::
+
+::: {.pcard}
+### Climate change & food crop production in Lagos
+
+![Study area: farm settlements in Badagry, Ikorodu and Epe local government areas, Lagos State](images/research/lagos-farm-settlements-study-area.jpg){.card-media fig-alt="Map of Lagos State showing study LGAs and farm settlement sampling points"}
+
+More than 80% of Nigeria's crop production depends on rainfall, so a changing climate puts food security at risk. I combined about two decades of **climate time series** (temperature and rainfall, Lagos weather stations) and **crop yield records for cassava and maize** with a survey of **180 farmers** at farm settlements in Badagry, Ikorodu and Epe.
+
+**Key takeaways**
+
+- **Maize is climate-sensitive; cassava much less so.** Multiple linear regression models explained 82% (maize) and 96% (cassava) of yield variation (adjusted R²). Maize yield was negatively correlated with minimum temperature (r = −0.61), while cassava yield mostly tracked area harvested (r = 0.98).
+- **Farmers see the change.** 79% were aware of climate change, 81% reported more pest and disease outbreaks, 73% rising rainfall, and 53% rising temperature.
+- **Adaptation needs support.** Farmers already adjust by crop, but need access to credit, irrigation and timely climate information.
+
+<span class="meta">Published in *Foods* (2022). [Paper](https://doi.org/10.3390/foods11243987)</span>
+
+::: {.tags}
+[Climate time series]{.tag} [Regression]{.tag} [Farmer survey]{.tag} [Food security]{.tag} [Nigeria]{.tag}
+:::
+:::
+
+::: {.pcard}
+### Listening for Religion in Lagos
+
+<!-- Slides: click 1–5 to switch. To add a photo, put it in images/research/lagos/ and replace a placeholder block with:
+![Caption](images/research/lagos/your-photo.jpg) -->
+
+::: {.paged .card-slides data-per-page="1" data-noscroll="1"}
+![Sound walk routes and listening sites on Lagos Island, in Surulere and in Badagry. Map by Titilayo Tajudeen.](images/research/lagos-sound-walk-map.jpg){fig-alt="Map of Lagos showing the Lagos Island sound walk route, the Abdulwahab Folawiyo Central Mosque in Surulere, and churches in Badagry"}
+
+::: {.photo-slot}
+**Photo:** A busy, noisy Lagos street or market (e.g. Idumota)<br><span class="slot-file">images/research/lagos/busy-market.jpg</span>
+:::
+
+::: {.photo-slot}
+**Photo:** A quieter, more serene corner of the city<br><span class="slot-file">images/research/lagos/quiet-place.jpg</span>
+:::
+
+::: {.photo-slot}
+**Photo:** Celestial Church of Christ worshippers in white<br><span class="slot-file">images/research/lagos/celestial-church.jpg</span>
+:::
+
+::: {.photo-slot}
+**Photo:** Worshippers walking to the Central Mosque for Friday prayers<br><span class="slot-file">images/research/lagos/central-mosque.jpg</span>
+:::
+:::
+
+Lagos is one of the largest cities in the world. In 2019 the state closed several churches and mosques over noise, and the head of the state environmental agency said 70% of the noise complaints her office received in 2020 were about religious activities. We asked how religious groups claim urban space through sound, and what arguments over how a city *should* sound reveal about religious belonging in Nigeria.
+
+In early 2021, I led a team of four field researchers in a pilot study, coordinating the work on the ground in Lagos. At three sites we made **field recordings, measured noise levels, and kept listening notes**:
+
+- a dawn sound walk on Lagos Island, past Idumota market and the call to prayer at Eréko mosque;
+- Friday Jum'ah prayers at the Abdulwahab Folawiyo Central Mosque in Surulere;
+- a Sunday morning among four churches in Badagry, from Methodist and Pentecostal to the Celestial Church of Christ.
+
+I also made the project's maps. Going forward, I'm interested in the environmental effects of sound on both people and wildlife in Lagos.
+
+<span class="meta">Brennan, Adeniyi & Tajudeen (2023), *Journal of African Cultural Studies*. [DOI](https://doi.org/10.1080/13696815.2023.2265838) · The full paper isn't open access. If you'd like to read it, [email me](mailto:tajudeentawakalt547@gmail.com?subject=Listening%20for%20Religion%20in%20Lagos%20paper) and I'll share a copy.</span>
+<!-- Add the web map link here when you have it, e.g.:
+<span class="meta">[Explore the sound map →](https://...)</span> -->
+
+::: {.tags}
+[Fieldwork]{.tag} [Sound recording]{.tag} [Noise measurement]{.tag} [Mapping]{.tag} [Team leadership]{.tag}
 :::
 :::
 

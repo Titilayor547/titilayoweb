@@ -20,7 +20,7 @@
         b.classList.toggle('active', i === n);
         b.setAttribute('aria-current', i === n ? 'page' : 'false');
       });
-      if (scroll && heading) heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (scroll && heading && !box.dataset.noscroll) heading.scrollIntoView({ behavior: 'smooth', block: 'start' });
     };
     for (let i = 0; i < pages; i++) {
       const b = document.createElement('button');
@@ -31,6 +31,37 @@
       nav.appendChild(b);
     }
     show(0, false);
+  });
+}
+</script>
+<!-- Photo carousels: any section marked {.carousel}. Adds left/right arrows; swipe and arrow keys also work. -->
+<script>
+{
+  document.querySelectorAll('.carousel').forEach(track => {
+    const items = Array.from(track.children);
+    const wrap = document.createElement('div');
+    wrap.className = 'carousel-wrap';
+    track.before(wrap); wrap.appendChild(track);
+    track.tabIndex = 0;
+    track.setAttribute('aria-label', 'Photo carousel, ' + items.length + ' photos');
+    const mk = (cls, label, sym) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'carousel-btn ' + cls; b.setAttribute('aria-label', label); b.innerHTML = sym; wrap.appendChild(b); return b; };
+    const prev = mk('prev', 'Previous photos', '&#8249;'), next = mk('next', 'Next photos', '&#8250;');
+    const count = document.createElement('div'); count.className = 'carousel-count'; wrap.appendChild(count);
+    const step = () => { const it = items[0]; return it ? it.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : track.clientWidth; };
+    const visible = () => Math.max(1, Math.round(track.clientWidth / step()));
+    const update = () => {
+      const max = track.scrollWidth - track.clientWidth - 2;
+      prev.disabled = track.scrollLeft <= 2; next.disabled = track.scrollLeft >= max;
+      const first = Math.round(track.scrollLeft / step());
+      const v = Math.min(visible(), items.length);
+      count.textContent = items.length > v ? (first + 1) + '–' + Math.min(first + v, items.length) + ' of ' + items.length : '';
+    };
+    const go = dir => track.scrollBy({ left: dir * step() * Math.max(1, visible() - 1), behavior: 'smooth' });
+    prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+    track.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    track.addEventListener('scroll', () => requestAnimationFrame(update), { passive: true });
+    window.addEventListener('resize', update);
+    update();
   });
 }
 </script>

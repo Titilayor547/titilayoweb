@@ -22,35 +22,47 @@ I fly drones to collect high-resolution imagery and LiDAR for forest and landsca
 
 ## LiDAR flights: Weyerhaeuser internship
 
-In summer 2025 I was a remote sensing intern at Weyerhaeuser's forestry research center in Centralia, Washington. I flew drones carrying **LiDAR and hyperspectral sensors** to map where trees are and what they look like, and analyzed the data to support forest management decisions. I also helped with forest inventory and developed **deep learning and spectral analysis methods to classify tree species**.
+From May 2025 to January 2026, I was a remote sensing intern at Weyerhaeuser's forestry research center in Centralia, Washington. I flew drones carrying **LiDAR and hyperspectral sensors** to map where trees are and what they look like, and analyzed the data to support forest management decisions. I also helped with forest inventory and developed **deep learning and spectral analysis methods to classify tree species**.
 
 <span class="meta">[Read the internship spotlight →](https://cnr.ncsu.edu/geospatial/news/2025/08/21/summer-internship-spotlight-titilayo-tajudeen-weyerhaeuser-company/)</span>
 
+::: {.carousel}
+![With the drone LiDAR system before a flight](images/drone/weyerhaeuser-drone-lidar.jpg){group="weyerhaeuser"}
+
+![GNSS survey pole in a harvested stand, Washington](images/drone/weyerhaeuser-gnss.jpg){group="weyerhaeuser"}
+
+![Setting up the drone LiDAR system for a flight](images/drone/weyerhaeuser-lidar-setup.jpg){group="weyerhaeuser"}
+
+![Preparing equipment in the field](images/drone/weyerhaeuser-flight.jpg){group="weyerhaeuser"}
+
+![Field survey setup in managed forest](images/drone/weyerhaeuser-field-1.jpg){group="weyerhaeuser"}
+
+![At Weyerhaeuser](images/drone/weyerhaeuser-sign.jpg){group="weyerhaeuser"}
+:::
+
+## Environmental sensing in Lagos: TETFund project
+
+From April to June 2021, I was a Research Assistant to Dr. Olanrewaju Lawal (Department of Geography and Planning, University of Port Harcourt) on a TETFund-funded project. I pre-selected field locations, organized daily field activities, and compiled the field results. Using portable environmental sensors, we measured **heavy metals** and **atmospheric and climatic conditions** at many locations across the Lagos metropolitan area.
+
 ::: {.gallery}
-::: {.photo-slot}
-**Photo:** LiDAR module setup on the drone<br><span class="slot-file">images/drone/weyerhaeuser-lidar-setup.jpg</span>
-:::
-::: {.photo-slot}
-**Photo:** Me flying / assisting during a LiDAR flight<br><span class="slot-file">images/drone/weyerhaeuser-flight-1.jpg</span>
-:::
-::: {.photo-slot}
-**Photo:** In the field during flight operations<br><span class="slot-file">images/drone/weyerhaeuser-flight-2.jpg</span>
-:::
+![Carrying the sensor equipment between sampling locations](images/fieldwork/lagos-sensing/field-sensing-2.jpg){group="lagos-sensing"}
+
+![The environmental sensor kit](images/fieldwork/lagos-sensing/sensor-kit.jpg){group="lagos-sensing"}
+
+![A teammate recording measurements](images/fieldwork/lagos-sensing/team-measuring.jpg){group="lagos-sensing"}
 :::
 
 ## Aerial imagery: Dorothea Dix Park, Raleigh
 
-Drone photos I took over Dorothea Dix Park, plus photos of me flying.
+Practice flights at Dorothea Dix Park.
 
 ::: {.gallery}
-::: {.photo-slot}
-**Photo:** Me flying at Dix Park<br><span class="slot-file">images/drone/dix-park-flying.jpg</span>
-:::
+![Flying the drone at Dix Park](images/drone/dix-park-flying.jpg){group="dix-park"}
+
+![The drone ready for takeoff](images/drone/dix-park-drone.jpg){group="dix-park"}
+
 ::: {.photo-slot}
 **Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-1.jpg</span>
-:::
-::: {.photo-slot}
-**Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-2.jpg</span>
 :::
 :::
 
@@ -58,11 +70,33 @@ Drone photos I took over Dorothea Dix Park, plus photos of me flying.
 
 Coastal ghost forests are stands of dead and dying trees. They are some of the most visible signs of sea level rise, rising salinity, and climate change. As saltwater moves inland, freshwater forests on the North Carolina coastal plain turn into standing dead snags surrounded by salt-tolerant shrubs, and eventually into marsh or open water.
 
-::: {.gallery}
-::: {.photo-slot}
-**Photo:** Standing dead trees among understory shrubs on the coastal plain<br><span class="slot-file">images/fieldwork/ghost-forest-1.jpg</span>
+::: {.carousel}
+```{=html}
+<figure><video src="images/fieldwork/ghost-forest.mp4" poster="images/fieldwork/ghost-forest-poster.jpg" autoplay loop muted playsinline aria-label="Video walking through a ghost forest"></video><figcaption>Walking through a ghost forest</figcaption></figure>
+<figure><video src="images/fieldwork/dead-trees-river-edge.mp4" poster="images/fieldwork/dead-trees-river-edge-poster.jpg" autoplay loop muted playsinline aria-label="Video of dead trees at the water's edge"></video><figcaption>Dead trees at the water's edge</figcaption></figure>
+```
+
+![A lone dead tree standing in open water, far from today's forest edge](images/fieldwork/ghost-forest-lone-tree.jpg){group="ghost-forest"}
+
+![Dead tree stumps on an eroding shoreline](images/fieldwork/shoreline-stumps.jpg){group="ghost-forest"}
 :::
-::: {.photo-slot}
-**Photo:** A lone dead tree in open water, far from today's forest edge<br><span class="slot-file">images/fieldwork/ghost-forest-2.jpg</span>
-:::
+
+## MS fieldwork: LiDAR scanning, wood samples & tree cores
+
+During my MS, I did fieldwork in an old-growth bald cypress forest: scanning knees with **mobile LiDAR**, measuring them, collecting **wood samples**, and taking **cores**. This fieldwork supported my [bald cypress knee research](research.qmd).
+
+::: {.carousel}
+![Scanning a 6-foot-tall bald cypress knee with an iPad LiDAR scanner](images/fieldwork/ms/ms-lidar-scanning.jpg){group="ms-fieldwork"}
+
+![Measuring knee height in the field](images/fieldwork/ms/ms-measuring-knee.jpg){group="ms-fieldwork"}
+
+![Taking a wood core from a bald cypress knee](images/fieldwork/ms/ms-wood-core.jpg){group="ms-fieldwork"}
+
+![Bald cypress knees at the study site](images/fieldwork/ms/ms-knees.jpg){group="ms-fieldwork"}
+
+![An old bald cypress with a large buttressed base](images/fieldwork/ms/ms-old-bald-cypress.jpg){group="ms-fieldwork"}
+
+![Meeting Dr. David, who dated the Black River's ancient bald cypress trees](images/fieldwork/ms/ms-dr-david.jpg){group="ms-fieldwork"}
+
+![Camping during fieldwork with my MS advisor](images/fieldwork/ms-camping-with-advisor.jpg){group="ms-fieldwork"}
 :::

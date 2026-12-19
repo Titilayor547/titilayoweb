@@ -8,6 +8,10 @@ project:
     - images/apple-touch-icon.png
     - images/favicon-512.png
     - images/logo.png
+    - images/logo-footer.png
+    - images/fieldwork/*.mp4
+    - libs/
+    - images/fieldwork/*-poster.jpg
 
 website:
   title: "Titilayo Tajudeen"
@@ -49,7 +53,7 @@ website:
         href: https://www.linkedin.com/in/titilayo-tajudeen
         aria-label: LinkedIn
       - icon: envelope
-        href: mailto:tttajude@ncsu.edu
+        href: mailto:tajudeentawakalt547@gmail.com
         aria-label: Email
 
 format:

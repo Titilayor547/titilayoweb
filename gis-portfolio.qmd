@@ -10,7 +10,7 @@ My dissertation leans on remote sensing, but much of my toolkit is classic GIS: 
 ::: {.card-grid}
 ::: {.pcard}
 ### Timber sale suitability assessment
-In collaborative research with the **USDA Forest Service**, I built ArcGIS Pro analyses and automated ArcPy workflows to assess suitability for timber sales.
+In collaborative research with the **USDA Forest Service**, I built ArcGIS Pro analyses and automated ArcPy workflows to assess suitability for timber sales. [See the TimberReach project →](research.qmd#other-projects)
 
 ::: {.tags}
 [ArcGIS Pro]{.tag} [ArcPy]{.tag} [Suitability modeling]{.tag}
@@ -50,14 +50,14 @@ Weighted suitability modeling, site suitability analysis, and image classificati
 
 ## Map gallery
 
-::: {.gallery}
-::: {.photo-slot}
-**Map:** Site suitability result<br><span class="slot-file">images/gis/site-suitability.jpg</span>
-:::
-::: {.photo-slot}
-**Map:** Cluster / hot spot analysis<br><span class="slot-file">images/gis/cluster-analysis.jpg</span>
-:::
-::: {.photo-slot}
-**Map:** Image classification<br><span class="slot-file">images/gis/image-classification.jpg</span>
-:::
+Maps I made in ArcGIS Pro for GIS 520. Click a map to see it full size.
+
+::: {.gallery .map-gallery}
+![Site suitability: favorable bear habitat in Great Smoky Mountains National Park](images/gis/site-suitability.jpg){group="gis-maps"}
+
+![Suitability modeling: three optimal bald eagle habitat locations, San Bernardino National Forest](images/gis/suitability-modeling.jpg){group="gis-maps"}
+
+![Cluster and outlier analysis (Anselin Local Moran's I): calls for service and median household income](images/gis/cluster-analysis.jpg){group="gis-maps"}
+
+![Supervised image classification: land cover for Blackwater National Wildlife Refuge](images/gis/image-classification.jpg){group="gis-maps"}
 :::

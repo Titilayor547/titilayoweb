@@ -3,3 +3,6 @@ _site/
 /.quarto/
 
 **/*.quarto_ipynb
+
+# Private for now (not published until the paper is out)
+images/posters/agu26-poster.jpg

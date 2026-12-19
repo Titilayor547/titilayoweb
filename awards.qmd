@@ -6,20 +6,22 @@ title: "Awards & News"
 
 ::: {.timeline}
 - [Dec 2026]{.when} Presented a poster on coastal forest retreat at **AGU26**.
+- [2026]{.when} **2nd place**, Poster Competition (Natural Systems Track), CNR Graduate Research Symposium, NC State.
 - [Sep 2026]{.when} Published **"Mapping coastal forest retreat using convolutional neural networks and different satellite imagery"** in *PLOS ONE*, as lead author. [Paper](https://doi.org/10.1371/journal.pone.0357346)
-- [2026]{.when} **Web Manager & Application Reviewer** for ComSciCon-Triangle 2026.
+- [2026]{.when} **Web Manager & Application Reviewer** for [ComSciCon-Triangle 2026](https://comscicon.org/chapter-workshops/comscicon-triangle-2026/).
 - [2026]{.when} **Small Pack Co-leader** for NC State's International Graduate Student Orientation.
 - [2026]{.when} **Mentor** in the Women in GIS 1:1 Mentorship Program (2026–2027).
 - [Sep 2025]{.when} **First place, Advanced Track**, N.C. Plant Science Initiative Hackathon, NC State, with a four-person team.
-- [Summer 2025]{.when} **Remote sensing intern** at Weyerhaeuser, Centralia, WA.
+- [May 2025–Jan 2026]{.when} **Remote sensing intern** at Weyerhaeuser, Centralia, WA.
 :::
 
 ## Fellowships & awards
 
 ::: {.timeline}
-- [Fellowship]{.when} **Mansour Doctoral Fellowship**, The Graduate School, NC State ($10,000)
+- [Fellowship]{.when} **Mansour Doctoral Fellowship**, The Graduate School, NC State ($10,000) · [About the fellowship](https://grad.ncsu.edu/mansour-graduate-fellows/)
 - [Fellowship]{.when} **Southeast CASC Global Change Research Fellowship**, Southeast Climate Adaptation Science Center, NC State (2023–2024)
 - [Fellowship]{.when} **Namkoong Family Graduate Fellowship**, Department of Forestry & Environmental Resources, NC State (2023, $500) · [Announcement](https://cnr.ncsu.edu/fer/?p=24871)
+- [Award]{.when} **2nd place, Poster Competition (Natural Systems Track)**, CNR Graduate Research Symposium, NC State (2026)
 - [Award]{.when} **First place, Advanced Track**, N.C. Plant Science Initiative (PSI) Hackathon (2025), NC State
 - [Scholarship]{.when} **WiGIS Graduate Scholarship**, Women in GIS ($1,000)
 - [Travel]{.when} **GSA Conference Award**, Graduate Student Association, NC State (Fall 2025, $1,500) · [Announcement](https://gsa.students.ncsu.edu/2025/10/28/gsa-names-16-conference-and-travel-award-winners/)
@@ -33,14 +35,18 @@ title: "Awards & News"
      (change data-per-page="5" on the line below to show more or fewer per page). -->
 
 ::: {.timeline .paged #news-list data-per-page="5"}
+- [Oct 2026]{.when} [October 2026 newsletter](https://secasc.ncsu.edu/2026/10/20/october-2026-newsletter/), *Southeast CASC*. Features my PLOS ONE article on mapping coastal forest retreat.
 - [Oct 2026]{.when} [Albemarle-Pamlico has lost a fifth of estuary forests: Study](https://coastalreview.org/2026/10/albemarle-pamlico-has-lost-a-fifth-of-estuary-forests-study/), *Coastal Review*. Interview about my PLOS ONE study.
 - [Oct 2026]{.when} [Why North Carolina ghost forests are increasing](https://www.starnewsonline.com/story/news/environment/2026/10/23/why-north-carolina-ghost-forests-are-increasing/92259846007/), *StarNews*
 - [Oct 2026]{.when} [Forests are dying along North Carolina's coast, and it's speeding up](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/), *NC State News*. Also covered by [Phys.org](https://phys.org/news/2026-10-forests-dying-north-carolina-coast.html) and [Earth.com](https://www.earth.com/environment/ghost-forests-are-spreading-rapidly-as-sea-levels-rise/).
+- [Feb 2025]{.when} [Learning, connecting and communicating: my reflections on ComSciCon-Triangle 2025](https://cnr.ncsu.edu/geospatial/news/2025/02/12/learning-connecting-and-communicating-my-reflections-on-comscicon-triangle-2025/), *NC State Center for Geospatial Analytics*. A piece I wrote about the science communication workshop.
 - [Oct 2025]{.when} [GSA names 16 Conference and Travel Award winners](https://gsa.students.ncsu.edu/2025/10/28/gsa-names-16-conference-and-travel-award-winners/), *NC State Graduate Student Association*. One of three Conference Award recipients for Fall 2025.
 - [Oct 2025]{.when} [Hacking climate and soil data for North Carolina's crops](https://cnr.ncsu.edu/geospatial/news/2025/10/09/hacking-climate-and-soil-data-for-north-carolinas-crops/), *NC State Center for Geospatial Analytics*. Our team won first place in the Advanced Track of the PSI Hackathon.
 - [Aug 2025]{.when} [Summer internship spotlight: Titilayo Tajudeen, Weyerhaeuser Company](https://cnr.ncsu.edu/geospatial/news/2025/08/21/summer-internship-spotlight-titilayo-tajudeen-weyerhaeuser-company/), *NC State Center for Geospatial Analytics*
+- [Apr 2024]{.when} [Reflections on Becoming Better Climate Educators: an interactive research and arts workshop](https://secasc.ncsu.edu/2024/04/22/becoming-better-climate-educators-workshop/), *Southeast CASC*. A workshop run by the 2023–24 Global Change Research Fellows, my cohort.
 - [Apr 2024]{.when} [Researcher Spotlight: Titilayo Tajudeen](https://secasc.ncsu.edu/2024/04/03/researcher-spotlight-titilayo-tajudeen/), *Southeast CASC*. On ghost forests and coastal forest loss from saltwater intrusion and sea level rise.
-- [Sep 2023]{.when} *"I Use Geospatial Analytics To…" Part VI*, NC State Center for Geospatial Analytics
-- [Jul 2023]{.when} *Announcing the 2023–2024 Southeast CASC Global Change Research Fellows*, Southeast CASC
+- [Nov 2023]{.when} [Global Change Seminar summary: Translation of Science, from research to application and adaptation](https://secasc.ncsu.edu/2023/11/20/global-change-seminar-summary-translation-of-science-from-research-to-application-and-adaptation/), *Southeast CASC*. I served on the planning committee.
+- [Sep 2023]{.when} ["I Use Geospatial Analytics To…" Part VI](https://cnr.ncsu.edu/geospatial/news/2023/09/08/use-geospatial-to/), *NC State Center for Geospatial Analytics*. On my work on forest hydrologic systems.
+- [Jul 2023]{.when} [Announcing the 2023–2024 Southeast CASC Global Change Research Fellows](https://secasc.ncsu.edu/2023/07/18/announcing-the-2023-2024-southeast-casc-global-change-research-fellows/), *Southeast CASC*
 - [Apr 2023]{.when} [2023 FER Graduate Student Award Winners](https://cnr.ncsu.edu/fer/?p=24871), *NC State Forestry & Environmental Resources*. Named a Namkoong Family Graduate Fellow, a fellowship for scholarship and ethics in forestry and conservation.
 :::

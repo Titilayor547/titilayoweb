@@ -11,6 +11,7 @@ title: "Awards & News"
 - [2026]{.when} **Web Manager & Application Reviewer** for [ComSciCon-Triangle 2026](https://comscicon.org/chapter-workshops/comscicon-triangle-2026/).
 - [2026]{.when} **Small Pack Co-leader** for NC State's International Graduate Student Orientation.
 - [2026]{.when} **Mentor** in the Women in GIS 1:1 Mentorship Program (2026–2027).
+- [Apr 2026]{.when} **Beacon Award**, Center for Geospatial Analytics, NC State.
 - [Sep 2025]{.when} **First place, Advanced Track**, N.C. Plant Science Initiative Hackathon, NC State, with a four-person team.
 - [2025]{.when} **Remote sensing intern** at Weyerhaeuser, Centralia, WA.
 :::
@@ -27,6 +28,7 @@ title: "Awards & News"
 - [Fellowship]{.when} **Southeast CASC Global Change Research Fellowship**, Southeast Climate Adaptation Science Center, NC State (2023–2024)
 - [Scholarship]{.when} **Women in GIS Graduate Scholarship**, Women in GIS (2024, $1,000) · [Scholarship archive](https://womeningis.wildapricot.org/Scholarships-Archive)
 - [Fellowship]{.when} **Namkoong Family Graduate Fellowship**, Department of Forestry & Environmental Resources, NC State (2023, $500) · [Announcement](https://cnr.ncsu.edu/fer/?p=24871)
+- [Award]{.when} **Beacon Award**, Center for Geospatial Analytics, NC State (2026)
 - [Award]{.when} **2nd place, Poster Competition (Natural Systems Track)**, CNR Graduate Research Symposium, NC State (2026)
 - [Award]{.when} **First place, Advanced Track**, N.C. Plant Science Initiative (PSI) Hackathon (2025), NC State
 - [Travel]{.when} **GSA Conference Award**, Graduate Student Association, NC State (Fall 2025, $1,500) · [Announcement](https://gsa.students.ncsu.edu/2025/10/28/gsa-names-16-conference-and-travel-award-winners/)

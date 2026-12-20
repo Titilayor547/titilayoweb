@@ -81,12 +81,12 @@ Bald cypress knees store carbon that standard forest inventories rarely measure.
 
 ::: {.pcard}
 ### Forest loss & ghost forest dashboard
-An interactive Streamlit app for exploring forest loss and ghost forest expansion along the North Carolina coast.
+An interactive map of North Carolina coastal land cover from 1985 to 2021, with a year slider to compare dates, forest loss and marsh–forest change maps, land cover area charts, and a Sankey diagram of how classes changed.
 
-<span class="meta">[Open the dashboard →](https://forestloss-n-ghostforest-dashboard.streamlit.app/)</span>
+<span class="meta">[Open the dashboard →](https://titilayor547.github.io/Forest_Loss-n-GhostForest-dashboard/)</span>
 
 ::: {.tags}
-[Streamlit]{.tag} [Python]{.tag} [Web mapping]{.tag}
+[MapLibre GL JS]{.tag} [Plotly]{.tag} [GitHub Pages]{.tag} [Web mapping]{.tag}
 :::
 :::
 

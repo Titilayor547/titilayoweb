@@ -5,14 +5,13 @@ subtitle: "Interactive tools for exploring coastal forest change."
 
 ## Forest loss & ghost forest dashboard
 
-An interactive Streamlit app for exploring forest loss and ghost forest expansion along the North Carolina coast.
+An interactive map of North Carolina coastal land cover from 1985 to 2021, with a year slider to compare dates, forest loss and marsh–forest change maps, land cover area charts, and a Sankey diagram of how classes changed.
 
-[Open the dashboard in a new tab →](https://forestloss-n-ghostforest-dashboard.streamlit.app/){.btn .btn-primary}
+[Open the dashboard in a new tab →](https://titilayor547.github.io/Forest_Loss-n-GhostForest-dashboard/){.btn .btn-primary}
 
-<iframe src="https://forestloss-n-ghostforest-dashboard.streamlit.app/?embed=true" style="width:100%; height:720px; border:1px solid rgba(31,78,95,.15); border-radius:12px; margin-top:1rem;" loading="lazy" title="Forest loss and ghost forest dashboard"></iframe>
-
-<span class="meta">If the dashboard says it is "asleep", click the button to wake it. Free Streamlit apps sleep when nobody has used them for a while.</span>
+<iframe src="https://titilayor547.github.io/Forest_Loss-n-GhostForest-dashboard/" style="width:100%; height:720px; border:1px solid rgba(31,78,95,.15); border-radius:12px; margin-top:1rem;" loading="lazy" title="Forest loss and ghost forest dashboard"></iframe>
 
 ## More coming
 
-Interactive maps of marsh retreat (1985–2022) and projected boundaries under future climate scenarios will be added here.
+- **Marsh retreat:** interactive maps of how the marsh–forest boundary moved from 1985 to 2022, and where it may move under future climate scenarios (SSP2-4.5 and SSP5-8.5).
+- **Salinity:** interactive maps of salinity monitoring stations, showing each station's record and episodic saltwater intrusion events, alongside interpolated salinity surfaces across the landscape.

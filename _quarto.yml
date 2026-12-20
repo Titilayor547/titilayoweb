@@ -26,6 +26,9 @@ website:
     card-style: summary_large_image
   page-navigation: false
   navbar:
+    logo: images/logo-footer.png
+    logo-alt: "Titilayo Tajudeen, home"
+    title: false
     left:
       - text: About
         href: index.qmd
@@ -75,5 +78,5 @@ format:
     lightbox: true
     # Width of the main content column (Quarto's default is 800px).
     grid:
-      body-width: 1040px
+      body-width: 1140px
       margin-width: 150px

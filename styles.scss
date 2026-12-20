@@ -271,3 +271,21 @@ strong { color: #eef2f2; }
 /* "Request my CV" button stands out from the other links */
 .about-link[href*="subject=CV"] { border-color: #f2b544 !important; color: #f2b544 !important; }
 .about-link[href*="subject=CV"]:hover { background: rgba(242,181,68,.12) !important; }
+
+/* Highlights: 4 across on wide screens, 2 on tablets, 1 on phones */
+.highlights ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.highlights strong { font-size: .88rem; }
+.highlights span { font-size: .74rem; }
+@media (max-width: 1200px) { .highlights ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .highlights ul { grid-template-columns: minmax(0, 1fr); } }
+
+/* Keep linked headings clear of the sticky top menu */
+section[id], h2[id], h3[id] { scroll-margin-top: 90px; }
+
+/* Top menu: logo on the left, page links centred with a little more space */
+.navbar-brand .navbar-logo { max-height: 46px; width: auto; }
+@media (min-width: 992px) {
+  #navbarCollapse { justify-content: center; }
+  #navbarCollapse .navbar-nav.me-auto { margin-left: auto !important; margin-right: auto !important; }
+  #navbarCollapse .navbar-nav .nav-link { padding-left: 1rem !important; padding-right: 1rem !important; }
+}

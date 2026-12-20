@@ -19,7 +19,7 @@ Click a pin to see what I presented there.
     { name: "Fort Collins, CO", ll: [40.5853, -105.0844], talks: ["May 2026 · Talk, ISFRE–Western Forest Economists Joint Meeting (TimberReach)"] },
     { name: "New Orleans, LA", ll: [29.9511, -90.0715], talks: ["Dec 2025 · Poster, AGU Annual Meeting"] },
     // attended: true draws a grey pin for events I attended without presenting.
-    { name: "Minneapolis, MN", ll: [44.9778, -93.2650], attended: true, talks: ["2022 · Attended, Women's Forest Congress"] },
+    { name: "Minneapolis, MN", ll: [44.9778, -93.2650], talks: ["2022 · Attended, Women's Forest Congress"] },
     { name: "Greenville, SC", ll: [34.8526, -82.3940], talks: ["Jan 2026 · Poster, ApSAF Conference (TimberReach)"] },
     { name: "Raleigh, NC", ll: [35.7847, -78.6821], talks: [
         "2026 · Poster, NC State Graduate Student Research Symposium",
@@ -75,10 +75,9 @@ Click a pin to see what I presented there.
 - [Oct 2023]{.when} **Talk**: "Individual Bald Cypress Knee Modeling from Mobile LiDAR." *Society of American Foresters National Convention*, Sacramento, CA · [Session page](https://safconvention2023.eventscribe.net/fsPopup.asp?efp=RVVYR1FYRVMxOTg5Nw&PresenterID=1652208&rnd=0.7055475&mode=presenterinfo)
 - [2023]{.when} **Poster**: "Individual Bald Cypress Knee Modeling from Mobile LiDAR." *CNR Graduate Research Symposium*, NC State, Raleigh
 - [Mar 2023]{.when} **Three Minute Thesis**. *CNR Annual Graduate Symposium*, NC State
+- [2022]{.when} **Attended**: *Women's Forest Congress*, Minneapolis, MN
 - [Nov 2019]{.when} **Paper**: Climate change and food crop production in Lagos. *3rd Annual International Conference on Africa in the Competitive 21st Century*, Lagos, Nigeria
 :::
-
-**Also attended:** Women's Forest Congress, Minneapolis, MN (2022).
 
 ## Poster gallery
 

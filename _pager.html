@@ -66,3 +66,12 @@
   });
 }
 </script>
+
+<!-- Links to a section (#name): jump again after photos and videos finish loading, since they shift the page. -->
+<script>
+window.addEventListener('load', () => {
+  if (!location.hash) return;
+  const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 60);
+});
+</script>

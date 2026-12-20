@@ -18,13 +18,17 @@ title: "Awards & News"
 ## Fellowships & awards
 
 ::: {.timeline}
+- [Assistantship]{.when} **PhD Graduate Research Assistantship**, Center for Geospatial Analytics, NC State. Four years, covering tuition and an annual stipend.
+- [Assistantship]{.when} **M.Sc. Graduate Research Assistantship**, covering tuition, student fees and an annual stipend.
+- [Award]{.when} **Summerville Family Forest Fund Award**, which supported travel for my M.Sc. research.
+- [Funded]{.when} **National Environmental Data Science Summit** (2024, 2025), fully funded participation.
+- [Funded]{.when} **ComSciCon-Triangle** (2025), fully funded participation.
 - [Fellowship]{.when} **Mansour Doctoral Fellowship**, The Graduate School, NC State ($10,000) · [About the fellowship](https://grad.ncsu.edu/mansour-graduate-fellows/)
 - [Fellowship]{.when} **Southeast CASC Global Change Research Fellowship**, Southeast Climate Adaptation Science Center, NC State (2023–2024)
-- [Scholarship]{.when} **Women in GIS Graduate Scholarship**, Women in GIS (2024) · [Scholarship archive](https://womeningis.wildapricot.org/Scholarships-Archive)
+- [Scholarship]{.when} **Women in GIS Graduate Scholarship**, Women in GIS (2024, $1,000) · [Scholarship archive](https://womeningis.wildapricot.org/Scholarships-Archive)
 - [Fellowship]{.when} **Namkoong Family Graduate Fellowship**, Department of Forestry & Environmental Resources, NC State (2023, $500) · [Announcement](https://cnr.ncsu.edu/fer/?p=24871)
 - [Award]{.when} **2nd place, Poster Competition (Natural Systems Track)**, CNR Graduate Research Symposium, NC State (2026)
 - [Award]{.when} **First place, Advanced Track**, N.C. Plant Science Initiative (PSI) Hackathon (2025), NC State
-- [Scholarship]{.when} **WiGIS Graduate Scholarship**, Women in GIS ($1,000)
 - [Travel]{.when} **GSA Conference Award**, Graduate Student Association, NC State (Fall 2025, $1,500) · [Announcement](https://gsa.students.ncsu.edu/2025/10/28/gsa-names-16-conference-and-travel-award-winners/)
 - [Travel]{.when} **CGA Travel Award**, Center for Geospatial Analytics, NC State ($1,000)
 - [Scholarship]{.when} **Dewef Rotary International Scholarship**, Rotary International District 9110 (₦100,000 over 3 years)

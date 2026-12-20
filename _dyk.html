@@ -50,7 +50,9 @@
       setTimeout(() => { card.hidden = true; }, 400);
       try { sessionStorage.setItem('dyk-seen', '1'); } catch (e) {}
     };
-    card.querySelector('.dyk-next').addEventListener('click', () => { pos = (pos + 1) % FACTS.length; showFact(); });
+    // The introduction only shows with the first fact; "Another fact" hides it.
+    const introEl = card.querySelector('.dyk-intro');
+    card.querySelector('.dyk-next').addEventListener('click', () => { if (introEl) introEl.hidden = true; pos = (pos + 1) % FACTS.length; showFact(); });
     card.querySelector('.dyk-close').addEventListener('click', close);
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && !card.hidden) close(); });
     if (!seen) {

@@ -16,12 +16,17 @@ Click a pin to see what I presented there.
   // To add a place: copy one line below and change the coordinates, place name and talks.
   const PLACES = [
     { name: "San Francisco, CA", ll: [37.7840, -122.4010], talks: ["Dec 2026 · Poster, AGU26 Annual Meeting"] },
+    { name: "Fort Collins, CO", ll: [40.5853, -105.0844], talks: ["May 2026 · Talk, ISFRE–Western Forest Economists Joint Meeting (TimberReach)"] },
+    { name: "New Orleans, LA", ll: [29.9511, -90.0715], talks: ["Dec 2025 · Poster, AGU Annual Meeting"] },
+    // attended: true draws a grey pin for events I attended without presenting.
+    { name: "Minneapolis, MN", ll: [44.9778, -93.2650], attended: true, talks: ["2022 · Attended, Women's Forest Congress"] },
     { name: "Greenville, SC", ll: [34.8526, -82.3940], talks: ["Jan 2026 · Poster, ApSAF Conference (TimberReach)"] },
     { name: "Raleigh, NC", ll: [35.7847, -78.6821], talks: [
         "2026 · Poster, NC State Graduate Student Research Symposium",
         "Apr 2025 · Poster, IALE-North America Annual Meeting",
         "2026 · Poster, CNR Graduate Research Symposium (2nd place, Natural Systems Track)",
         "Mar 2024 · Talk, CNR Graduate Research Symposium",
+        "2023 · Poster, CNR Graduate Research Symposium",
         "Mar 2023 · Three Minute Thesis, CNR Graduate Symposium"] },
     { name: "Durham, NC (Duke University)", ll: [36.0014, -78.9382], talks: ["Apr 2025 · Poster, 6th Geoscience Alliance Conference (GA-6)"] },
     { name: "Sacramento, CA", ll: [38.5816, -121.4944], talks: ["Oct 2023 · Talk, Society of American Foresters National Convention"] },
@@ -36,8 +41,13 @@ Click a pin to see what I presented there.
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
     }).addTo(map);
     const esc = t => String(t).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    // Map pins: red for presentations, grey for events I attended.
+    const pin = color => L.divIcon({
+      className: 'map-pin', iconSize: [26, 36], iconAnchor: [13, 35], popupAnchor: [0, -30],
+      html: '<svg viewBox="0 0 26 36" width="26" height="36" aria-hidden="true"><path d="M13 1C6.4 1 1 6.3 1 12.9 1 22 13 35 13 35s12-13 12-22.1C25 6.3 19.6 1 13 1z" fill="' + color + '" stroke="#fff" stroke-width="2"/><circle cx="13" cy="13" r="4.5" fill="#fff"/></svg>'
+    });
     const pts = PLACES.map(p => {
-      L.circleMarker(p.ll, { radius: 8, color: '#efe6d2', weight: 2, fillColor: '#5fb8b4', fillOpacity: .95 })
+      L.marker(p.ll, { icon: pin(p.attended ? '#8a979b' : '#e23d3d'), title: p.name })
         .bindPopup('<strong>' + esc(p.name) + '</strong><br>' + p.talks.map(esc).join('<br>'))
         .bindTooltip(esc(p.name)).addTo(map);
       return p.ll;
@@ -56,14 +66,19 @@ Click a pin to see what I presented there.
 - [Dec 2026]{.when} **Poster**: "Retreating Forests, Advancing Marshes: Predicting Coastal Forest Loss under Historical and Future Climate in NC, USA." *AGU Annual Meeting (AGU26)*, San Francisco, CA
 - [2026]{.when} **Poster**: "Coastal Forest Retreat under Current and Future Climate and Sea Level Rise Projections." *NC State 19th Annual Graduate Student Research Symposium*, Raleigh, NC
 - [2026]{.when} **Poster**. *CNR Graduate Research Symposium*, NC State, Raleigh. **2nd place**, Poster Competition (Natural Systems Track)
+- [May 2026]{.when} **Talk**: "TimberReach: A Geospatial Application for Quantifying Merchantable Timber." *Joint Meeting of the International Society of Forest Resource Economics and Western Forest Economists*, Fort Collins, CO
 - [Jan 2026]{.when} **Poster**: "TimberReach: Timber harvest site suitability analysis using historical data." *Appalachian Society of American Foresters (ApSAF) Conference*, Greenville, SC
+- [Dec 2025]{.when} **Poster** (B44E-07): "From Pixels to Patterns: Mapping Coastal Forest Retreat in North Carolina using Deep Learning and Multisource Satellite Data." Tajudeen, T., Martin, K. L., Tulbure, M., and Ardón, M. *AGU Annual Meeting*, New Orleans, LA
 - [Apr 2025]{.when} **Poster**: "How is climate change reshaping coastal forests?" *IALE-North America Annual Meeting*, Raleigh, NC
 - [Apr 2025]{.when} **Poster**. *6th Geoscience Alliance Conference (GA-6)*, Duke University, Durham, NC
 - [Mar 2024]{.when} **Talk**: "Individual bald cypress knee modeling from mobile LiDAR." *CNR Graduate Research Symposium*, NC State, Raleigh
-- [Oct 2023]{.when} **Talk**: "Individual bald cypress knee modeling from mobile LiDAR." *Society of American Foresters National Convention*, Sacramento, CA
+- [Oct 2023]{.when} **Talk**: "Individual Bald Cypress Knee Modeling from Mobile LiDAR." *Society of American Foresters National Convention*, Sacramento, CA · [Session page](https://safconvention2023.eventscribe.net/fsPopup.asp?efp=RVVYR1FYRVMxOTg5Nw&PresenterID=1652208&rnd=0.7055475&mode=presenterinfo)
+- [2023]{.when} **Poster**: "Individual Bald Cypress Knee Modeling from Mobile LiDAR." *CNR Graduate Research Symposium*, NC State, Raleigh
 - [Mar 2023]{.when} **Three Minute Thesis**. *CNR Annual Graduate Symposium*, NC State
 - [Nov 2019]{.when} **Paper**: Climate change and food crop production in Lagos. *3rd Annual International Conference on Africa in the Competitive 21st Century*, Lagos, Nigeria
 :::
+
+**Also attended:** Women's Forest Congress, Minneapolis, MN (2022).
 
 ## Poster gallery
 
@@ -80,7 +95,7 @@ Click a poster to see it full size.
 
 ![IALE-North America (2025): How is climate change reshaping coastal forests?](images/posters/iale-2025-poster.jpg){group="posters"}
 
-![Society of American Foresters (SAF) National Convention (2023): Individual Bald Cypress Knee Modeling using Mobile LiDAR](images/posters/saf-2023-bald-cypress-knee-poster.jpg){group="posters"}
+![CNR Graduate Research Symposium, NC State (2023): Individual Bald Cypress Knee Modeling from Mobile LiDAR](images/posters/saf-2023-bald-cypress-knee-poster.jpg){group="posters"}
 
 ![Presenting my poster at the CNR Graduate Research Symposium, NC State](images/posters/cnr-symposium-presenting.jpg){group="posters"}
 :::

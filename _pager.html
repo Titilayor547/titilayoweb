@@ -5,7 +5,8 @@
   document.querySelectorAll('.paged').forEach(box => {
     const per = parseInt(box.dataset.perPage || '5', 10);
     const holder = box.querySelector('ul') || box.querySelector('.hobby-grid, .gallery, .card-grid') || box;
-    const items = Array.from(holder.children);
+    // Empty photo placeholders are hidden for now, so they don't count as pages.
+    const items = Array.from(holder.children).filter(el => !el.matches('.photo-slot'));
     const pages = Math.ceil(items.length / per);
     if (pages < 2) return;
     const nav = document.createElement('nav');

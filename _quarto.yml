@@ -9,6 +9,7 @@ project:
     - images/favicon-512.png
     - images/logo.png
     - images/logo-footer.png
+    - images/share-card.png
     - images/fieldwork/*.mp4
     - libs/
     - images/fieldwork/*-poster.jpg
@@ -18,7 +19,11 @@ website:
   description: "Geospatial data scientist and PhD candidate studying how coastal forests respond to sea level rise and climate change."
   site-url: "https://www.titilayo-tajudeen.com"
   favicon: images/favicon-32.png
-  open-graph: true
+  open-graph:
+    image: images/share-card.png
+  twitter-card:
+    image: images/share-card.png
+    card-style: summary_large_image
   page-navigation: false
   navbar:
     left:

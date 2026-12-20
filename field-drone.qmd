@@ -22,7 +22,7 @@ I fly drones to collect high-resolution imagery and LiDAR for forest and landsca
 
 ## LiDAR flights: Weyerhaeuser internship
 
-From May 2025 to January 2026, I was a remote sensing intern at Weyerhaeuser's forestry research center in Centralia, Washington. I flew drones carrying **LiDAR and hyperspectral sensors** to map where trees are and what they look like, and analyzed the data to support forest management decisions. I also helped with forest inventory and developed **deep learning and spectral analysis methods to classify tree species**.
+In 2025, I was a remote sensing intern at Weyerhaeuser's forestry research center in Centralia, Washington. I flew drones carrying **LiDAR and hyperspectral sensors** to map where trees are and what they look like, and analyzed the data to support forest management decisions. I also helped with forest inventory and developed **deep learning and spectral analysis methods to classify tree species**.
 
 <span class="meta">[Read the internship spotlight →](https://cnr.ncsu.edu/geospatial/news/2025/08/21/summer-internship-spotlight-titilayo-tajudeen-weyerhaeuser-company/)</span>
 
@@ -38,32 +38,6 @@ From May 2025 to January 2026, I was a remote sensing intern at Weyerhaeuser's f
 ![Field survey setup in managed forest](images/drone/weyerhaeuser-field-1.jpg){group="weyerhaeuser"}
 
 ![At Weyerhaeuser](images/drone/weyerhaeuser-sign.jpg){group="weyerhaeuser"}
-:::
-
-## Environmental sensing in Lagos: TETFund project
-
-From April to June 2021, I was a Research Assistant to Dr. Olanrewaju Lawal (Department of Geography and Planning, University of Port Harcourt) on a TETFund-funded project. I pre-selected field locations, organized daily field activities, and compiled the field results. Using portable environmental sensors, we measured **heavy metals** and **atmospheric and climatic conditions** at many locations across the Lagos metropolitan area.
-
-::: {.gallery}
-![Carrying the sensor equipment between sampling locations](images/fieldwork/lagos-sensing/field-sensing-2.jpg){group="lagos-sensing"}
-
-![The environmental sensor kit](images/fieldwork/lagos-sensing/sensor-kit.jpg){group="lagos-sensing"}
-
-![A teammate recording measurements](images/fieldwork/lagos-sensing/team-measuring.jpg){group="lagos-sensing"}
-:::
-
-## Aerial imagery: Dorothea Dix Park, Raleigh
-
-Practice flights at Dorothea Dix Park.
-
-::: {.gallery}
-![Flying the drone at Dix Park](images/drone/dix-park-flying.jpg){group="dix-park"}
-
-![The drone ready for takeoff](images/drone/dix-park-drone.jpg){group="dix-park"}
-
-::: {.photo-slot}
-**Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-1.jpg</span>
-:::
 :::
 
 ## Ghost forest fieldwork: North Carolina coastal plain
@@ -99,4 +73,30 @@ During my MS, I did fieldwork in an old-growth bald cypress forest: scanning kne
 ![Meeting Dr. David, who dated the Black River's ancient bald cypress trees](images/fieldwork/ms/ms-dr-david.jpg){group="ms-fieldwork"}
 
 ![Camping during fieldwork with my MS advisor](images/fieldwork/ms-camping-with-advisor.jpg){group="ms-fieldwork"}
+:::
+
+## Environmental sensing in Lagos: TETFund project
+
+From April to June 2021, I was a Research Assistant to Dr. Olanrewaju Lawal (Department of Geography and Planning, University of Port Harcourt) on a TETFund-funded project. I pre-selected field locations, organized daily field activities, and compiled the field results. Using portable environmental sensors, we measured **heavy metals** and **atmospheric and climatic conditions** at many locations across the Lagos metropolitan area.
+
+::: {.gallery}
+![Carrying the sensor equipment between sampling locations](images/fieldwork/lagos-sensing/field-sensing-2.jpg){group="lagos-sensing"}
+
+![The environmental sensor kit](images/fieldwork/lagos-sensing/sensor-kit.jpg){group="lagos-sensing"}
+
+![A teammate recording measurements](images/fieldwork/lagos-sensing/team-measuring.jpg){group="lagos-sensing"}
+:::
+
+## Aerial imagery: Dorothea Dix Park, Raleigh
+
+Practice flights at Dorothea Dix Park.
+
+::: {.gallery}
+![Flying the drone at Dix Park](images/drone/dix-park-flying.jpg){group="dix-park"}
+
+![The drone ready for takeoff](images/drone/dix-park-drone.jpg){group="dix-park"}
+
+::: {.photo-slot}
+**Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-1.jpg</span>
+:::
 :::

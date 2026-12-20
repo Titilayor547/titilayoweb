@@ -6,7 +6,7 @@ title: "Publications"
 
 ::: {.pub}
 [Tajudeen, T. T.]{.me}, Ardón, M., Tulbure, M., & Martin, K. L. (2026). Mapping coastal forest retreat using convolutional neural networks and different satellite imagery. [PLOS ONE]{.venue}, 21(9), e0357346.
-[DOI](https://doi.org/10.1371/journal.pone.0357346) · [NC State news release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)
+[DOI](https://doi.org/10.1371/journal.pone.0357346) · [Code](https://github.com/Titilayor547/Convolutional-Neural-Networks-and-Different-Satellites-to-Map-Coastal-Forest-Retreat) · [Dataset (Dryad)](https://doi.org/10.5061/dryad.w9ghx3g5w) · [NC State news release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)
 :::
 
 ::: {.pub}

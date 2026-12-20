@@ -7,20 +7,22 @@ My PhD projects together form one picture of coastal change in North Carolina. I
 
 ::: {.card-grid}
 
-::: {.pcard}
+::: {.pcard .long}
 ### Mapping ghost forests with deep learning
 
 ```{=html}
 <video class="card-media" src="images/fieldwork/ghost-forest.mp4" poster="images/fieldwork/ghost-forest-poster.jpg" autoplay loop muted playsinline aria-label="Video of a ghost forest on the North Carolina coast"></video>
 ```
 
+::: {.card-body}
 Ghost forests are stands of dead trees left behind as saltwater pushes inland. I built a patch-based convolutional neural network (CNN) that maps forest, ghost forest, shrub, marsh, water and cultivated land from **Landsat and Sentinel-2** imagery across North Carolina's Albemarle-Pamlico Peninsula.
 
 **Phenology:** dead trees don't green up the way living trees do, so seasonal timing helps tell ghost forests apart from living forest. I smoothed NDVI time series (Savitzky–Golay filter), stacking three years to fill cloud gaps, and extracted six phenology metrics: start and length of the growing season, base NDVI, day of peak greenness, peak NDVI, and amplitude. I fed these to the model along with spectral and topographic inputs. Phenology and topography improved separation of the ghost forest class. Adding phenology raised Sentinel-2's accuracy but slightly lowered Landsat 8's (both significant, McNemar's test).
 
 **Results:** Sentinel-2 reached an F1 score of 96.3 versus 93.4 for Landsat in 2021. The maps show the peninsula **lost 21% of its coastal forest (about 64,220 ha) between 1985 and 2021**, with loss **speeding up after 2010**. Closeness to tidal channels, salinity, and relative sea level rise were the main drivers.
+:::
 
-<span class="meta">Published in *PLOS ONE* (2026). [Paper](https://doi.org/10.1371/journal.pone.0357346) · [Press release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)</span>
+<span class="meta">Published in *PLOS ONE* (2026). [Paper](https://doi.org/10.1371/journal.pone.0357346) · [Code](https://github.com/Titilayor547/Convolutional-Neural-Networks-and-Different-Satellites-to-Map-Coastal-Forest-Retreat) · [Dataset (Dryad)](https://doi.org/10.5061/dryad.w9ghx3g5w) · [Press release](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)</span>
 
 ::: {.tags}
 [TensorFlow]{.tag} [CNN]{.tag} [Landsat]{.tag} [Sentinel-2]{.tag} [Phenology]{.tag} [Time series]{.tag}
@@ -38,9 +40,14 @@ I measure how far the marsh–forest boundary moved between 1985 and 2022 along 
 :::
 :::
 
-::: {.pcard}
+::: {.pcard .split}
 ### Saltwater intrusion & tree growth
+
+![Top: drought severity (wet vs. drought). Bottom: surface salinity (ppt) at a mesohaline station, with episodic salinity events shaded, the station threshold (dotted) and the trend (dashed).](images/research/salinity-drought-events.jpg){.card-media group="salinity" fig-alt="Two stacked time series from 1991 to 2024: drought severity, and surface salinity at a mesohaline station with shaded salinity events and a rising trend line"}
+
 I combine salinity records from USGS, STORET, NPS, and RTI into one analysis-ready dataset. From it I compute metrics for episodic saltwater intrusion events, such as duration, peak salinity, and time between events, then interpolate them across the landscape. GAMs relate salinity, precipitation, and their interaction to tree growth rates.
+
+<span class="meta">[Code on GitHub](https://github.com/Titilayor547/Salinity) (in progress)</span>
 
 ::: {.tags}
 [Data harmonization]{.tag} [IDW / kriging]{.tag} [GAMs]{.tag} [Python & R]{.tag}
@@ -56,19 +63,19 @@ With an industry partner, I use repeat LiDAR canopy height models to detect indi
 :::
 :::
 
-::: {.pcard}
+::: {.pcard .split}
 ### Carbon in old-growth bald cypress knees (MS)
 
 ![](images/research/bald-cypress-knee-model.jpg){.card-media fig-alt="LiDAR point cloud of a bald cypress knee modeled as a cone, a convex hull, and stacked slices at different heights"}
 
-I used **mobile LiDAR** point clouds to model individual bald cypress knees and estimate how much carbon they store in an old-growth forested wetland. I compared simple cone and convex-hull shapes with models built from thin horizontal slices of each knee.
+Bald cypress knees store carbon that standard forest inventories rarely measure. In Three Sisters Swamp (Black River, North Carolina), I used **mobile LiDAR** (iPad Pro) and field measurements of 55 randomly selected knees. I estimated knee volume with two point-cloud algorithms, convex-hull by slicing and canopy-surface height, and compared them with a standard allometric cone equation. I then followed a **carbon accounting chain**: wood density from oven-dried wood samples turned volume into biomass, a carbon fraction (53.1%) turned biomass into carbon, and knee density from fixed-radius plots scaled it to the stand.
 
-<span class="meta">Figure: Tajudeen et al. (2025), *Frontiers in Forests and Global Change*, CC BY 4.0.</span>
+**Key findings:** LiDAR heights matched field heights closely (r = 0.98). Both algorithms gave higher volumes than the allometric cone because they capture the knees' irregular shape and concavities. Knees held an estimated **61.9 ± 23.4 Mg ha⁻¹ aboveground biomass and 32.83 ± 12.38 Mg C ha⁻¹**, a carbon pool that cone-based methods underestimate.
 
-<span class="meta">Published in *Frontiers in Forests and Global Change* (2025). [Paper](https://doi.org/10.3389/ffgc.2025.1427376) · [Code & data](https://github.com/Titilayor547/Knee_Data)</span>
+<span class="meta">Figure: Tajudeen et al. (2025), *Frontiers in Forests and Global Change*, CC BY 4.0. [Paper](https://doi.org/10.3389/ffgc.2025.1427376) · [Code & data](https://github.com/Titilayor547/Knee_Data)</span>
 
 ::: {.tags}
-[Mobile LiDAR]{.tag} [Point clouds]{.tag} [Biomass & carbon]{.tag}
+[Mobile LiDAR]{.tag} [CloudCompare]{.tag} [ArcGIS Survey123]{.tag} [Allometry]{.tag} [Wood density]{.tag} [Biomass & carbon accounting]{.tag} [Plot-based scaling]{.tag} [Python]{.tag} [R]{.tag} [Excel]{.tag}
 :::
 :::
 
@@ -89,25 +96,28 @@ An interactive Streamlit app for exploring forest loss and ghost forest expansio
 
 ::: {.card-grid}
 
-::: {.pcard}
+::: {.pcard .split}
 ### TimberReach: timber harvest site suitability (USDA Forest Service)
 
 ![National Forests studied: Pacific Northwest (Region 6) and Southeast (Region 8)](images/research/timberreach-study-area.jpg){.card-media fig-alt="Map of the contiguous US with studied National Forests shaded green in the Pacific Northwest and orange in the Southeast"}
 
-Timber sales on National Forests sometimes get **no bids**, which delays harvests and adds costs. With the USDA Forest Service, I built a master spatial dataset from 20 years (2004–2024) of timber harvest and bid records, species and price data, FIA plot data, terrain, and distance to sawmills. Joining these sources took a lot of **data cleaning, spatial joins, and a workflow to reconcile records that didn't line up in space or time**. I analyzed timber and species prices, then fit statistical and **Random Forest** models for the Pacific Northwest and the Southeast to find what drives no-bid sales and where harvest sites are most suitable.
+Timber sales on National Forests sometimes get **no bids**, which delays harvests and adds costs. With the USDA Forest Service, I built a master spatial dataset of 20 years (2004–2024) of timber sales. It combines sale and bid records, harvest polygons, **species-level volumes and unit prices**, FIA-derived stand attributes (age, height, stocking, species diversity), historical stand- and plot-level silvicultural management records, terrain, and distance to sawmills and roads. I also added historical burn and fire events to explain salvage sales. I reconciled records that didn't match across sources, including mismatched IDs, units (MBF vs. CCF) and geometries. I collapsed repeated species entries with **volume-weighted prices** and grouped species by region, so each sale's total volume and value stay accurate. I then fit **Random Forest** models of bid value per sale, per CCF and per acre, plus a no-bid classifier.
 
-<span class="meta">Poster at the Appalachian Society of American Foresters (ApSAF) conference, Greenville, SC, January 2026. [See the poster](talks.qmd#poster-gallery)</span>
+**Key findings:** about 40% of Pacific Northwest timber volume went unsold in 2014. Distance to sawmills drives sales in the Southeast, and a higher share of salvage volume raises the chance a sale goes unsold.
+
+<span class="meta">Presented at ApSAF (Greenville, SC, Jan 2026) and the ISFRE–Western Forest Economists joint meeting (Fort Collins, CO, May 2026). [See the poster](talks.qmd#poster-gallery)</span>
 
 ::: {.tags}
-[Data reconciliation]{.tag} [Spatial joins]{.tag} [Random Forest]{.tag} [Suitability modeling]{.tag} [ArcGIS Pro / ArcPy]{.tag}
+[Python (pandas, GeoPandas)]{.tag} [Data reconciliation]{.tag} [Volume-weighted price aggregation]{.tag} [FIA stand data]{.tag} [Random Forest]{.tag} [ArcGIS Pro / ArcPy]{.tag} [Excel]{.tag}
 :::
 :::
 
-::: {.pcard}
+::: {.pcard .long}
 ### Climate change & food crop production in Lagos
 
 ![Study area: farm settlements in Badagry, Ikorodu and Epe local government areas, Lagos State](images/research/lagos-farm-settlements-study-area.jpg){.card-media fig-alt="Map of Lagos State showing study LGAs and farm settlement sampling points"}
 
+::: {.card-body}
 More than 80% of Nigeria's crop production depends on rainfall, so a changing climate puts food security at risk. I combined about two decades of **climate time series** (temperature and rainfall, Lagos weather stations) and **crop yield records for cassava and maize** with a survey of **180 farmers** at farm settlements in Badagry, Ikorodu and Epe.
 
 **Key takeaways**
@@ -115,6 +125,7 @@ More than 80% of Nigeria's crop production depends on rainfall, so a changing cl
 - **Maize is climate-sensitive; cassava much less so.** Multiple linear regression models explained 82% (maize) and 96% (cassava) of yield variation (adjusted R²). Maize yield was negatively correlated with minimum temperature (r = −0.61), while cassava yield mostly tracked area harvested (r = 0.98).
 - **Farmers see the change.** 79% were aware of climate change, 81% reported more pest and disease outbreaks, 73% rising rainfall, and 53% rising temperature.
 - **Adaptation needs support.** Farmers already adjust by crop, but need access to credit, irrigation and timely climate information.
+:::
 
 <span class="meta">Published in *Foods* (2022). [Paper](https://doi.org/10.3390/foods11243987)</span>
 
@@ -123,7 +134,7 @@ More than 80% of Nigeria's crop production depends on rainfall, so a changing cl
 :::
 :::
 
-::: {.pcard}
+::: {.pcard .long}
 ### Listening for Religion in Lagos
 
 <!-- Slides: click 1–5 to switch. To add a photo, put it in images/research/lagos/ and replace a placeholder block with:
@@ -149,6 +160,7 @@ More than 80% of Nigeria's crop production depends on rainfall, so a changing cl
 :::
 :::
 
+::: {.card-body}
 Lagos is one of the largest cities in the world. In 2019 the state closed several churches and mosques over noise, and the head of the state environmental agency said 70% of the noise complaints her office received in 2020 were about religious activities. We asked how religious groups claim urban space through sound, and what arguments over how a city *should* sound reveal about religious belonging in Nigeria.
 
 In early 2021, I led a team of four field researchers in a pilot study, coordinating the work on the ground in Lagos. At three sites we made **field recordings, measured noise levels, and kept listening notes**:
@@ -158,6 +170,7 @@ In early 2021, I led a team of four field researchers in a pilot study, coordina
 - a Sunday morning among four churches in Badagry, from Methodist and Pentecostal to the Celestial Church of Christ.
 
 I also made the project's maps. Going forward, I'm interested in the environmental effects of sound on both people and wildlife in Lagos.
+:::
 
 <span class="meta">Brennan, Adeniyi & Tajudeen (2023), *Journal of African Cultural Studies*. [DOI](https://doi.org/10.1080/13696815.2023.2265838) · The full paper isn't open access. If you'd like to read it, [email me](mailto:tajudeentawakalt547@gmail.com?subject=Listening%20for%20Religion%20in%20Lagos%20paper) and I'll share a copy.</span>
 <!-- Add the web map link here when you have it, e.g.:
@@ -168,6 +181,16 @@ I also made the project's maps. Going forward, I'm interested in the environment
 :::
 :::
 
+:::
+
+## Some class & group projects
+
+::: {.mini-list}
+- **Stand-level growth & yield modeling.** Simulated 12 stand scenarios in the Forest Vegetation Simulator (FVS) and Excel stand-level models, varying planting density, site index and thinning (to 45% or 60% of max SDI). Thinning, lower density and better sites raised quadratic mean diameter (QMD) at final harvest from 8.1 to 13 inches.<br>[FVS]{.tag} [Excel]{.tag} [Growth & yield]{.tag} [Stand density (SDI)]{.tag}
+- **Fire risk classification.** With my group, replicated the FireRisk benchmark (Shen et al., 2023, *DICTA*), classifying fire risk from NAIP aerial imagery and Sentinel-2 with supervised and self-supervised deep learning.<br>[NAIP]{.tag} [Sentinel-2]{.tag} [Self-supervised learning]{.tag}
+- **GANs for sea surface temperature.** Applied generative adversarial networks (GANs) to sea surface temperature data.<br>[Deep learning]{.tag} [GANs]{.tag}
+- **Watershed delineation & land cover change.** Delineated watersheds and analyzed land cover change, then shared the results in an ArcGIS web map and web app.<br>[ArcGIS Pro]{.tag} [ArcGIS Online]{.tag} [Web apps]{.tag}
+- **Object-based image analysis (GEOBIA).** Explored segmenting imagery into meaningful image objects and classifying those objects, rather than individual pixels.<br>[GEOBIA]{.tag} [Segmentation]{.tag}
 :::
 
 ## Skills & tools

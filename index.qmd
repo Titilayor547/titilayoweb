@@ -2,6 +2,12 @@
 title: "Titilayo Tajudeen"
 subtitle: "Geospatial Data Scientist · Coastal Landscape Ecologist · Forest Biometrician · Certified Remote Pilot<br>PhD Candidate, Center for Geospatial Analytics, NC State University"
 image: images/profile.jpg
+# Image shown when this page is shared on LinkedIn, X, etc.
+open-graph:
+  image: images/share-card.png
+twitter-card:
+  image: images/share-card.png
+  card-style: summary_large_image
 about:
   template: trestles
   image-shape: rounded
@@ -22,9 +28,22 @@ about:
     - icon: twitter-x
       text: X
       href: https://x.com/Titilayor547
+    # CV is shared on request only: this opens an email to you with a short request form.
+    - icon: file-earmark-person
+      text: Request my CV
+      href: "mailto:tajudeentawakalt547@gmail.com?subject=CV%20request&body=Hi%20Titilayo%2C%0D%0A%0D%0AI%27d%20like%20to%20request%20a%20copy%20of%20your%20CV.%0D%0A%0D%0AName%3A%20%0D%0AOrganization%3A%20%0D%0ARole%20or%20reason%3A%20%0D%0A%0D%0AThank%20you%21"
 ---
 
-<span class="status-pill">Defending March 2027 · Open to roles in geospatial data science, remote sensing & coastal change research</span>
+<span class="status-pill">Potentially defending March 2027 · Open to roles in geospatial data science, remote sensing, forest biometrics & coastal change research</span>
+
+::: {.highlights}
+- [**PLOS ONE 2026**<span>Lead author, coastal forest retreat · featured by NC State News and Coastal Review</span>](https://news.ncsu.edu/2026/10/forests-are-dying-along-north-carolinas-coast-and-its-speeding-up/)
+- [**1st place, hackathon**<span>N.C. Plant Science Initiative Hackathon, Advanced Track (2025)</span>](awards.qmd)
+- [**2nd place, poster**<span>CNR Graduate Research Symposium, Natural Systems Track (2026)</span>](awards.qmd)
+- [**USDA Forest Service**<span>Research collaboration on timber sale suitability</span>](research.qmd#timberreach-timber-harvest-site-suitability-usda-forest-service)
+- [**Weyerhaeuser**<span>Remote sensing internship (2025) and PhD collaboration on LiDAR tree growth (2026–2027)</span>](research.qmd#lidar-derived-tree-growth-in-planted-forests)
+- [**FAA Part 107**<span>Certified drone pilot, drone LiDAR fieldwork</span>](field-drone.qmd)
+:::
 
 I use **satellite and airborne remote sensing, LiDAR, forest biometrics, field data, and machine learning** to measure and forecast how landscapes and forests change. My dissertation looks at **coastal forested wetland retreat under current and projected sea level rise and climate change** in North Carolina. It asks where ghost forests are spreading, how fast the marsh–forest boundary is moving inland, and how saltwater intrusion and climate extremes affect tree growth.
 

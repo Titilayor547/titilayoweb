@@ -10,6 +10,7 @@ project:
     - images/logo.png
     - images/logo-footer.png
     - images/share-card.png
+    - images/favicon.ico
     - images/fieldwork/*.mp4
     - libs/
     - images/fieldwork/*-poster.jpg

@@ -75,3 +75,18 @@ window.addEventListener('load', () => {
   if (el) setTimeout(() => el.scrollIntoView({ block: 'start' }), 60);
 });
 </script>
+
+<!-- Top menu: mark the current page (including pages inside the Research menu) so it keeps its underline. -->
+<script>
+{
+  const here = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+  document.querySelectorAll('#navbarCollapse a.nav-link[href], #navbarCollapse a.dropdown-item[href]').forEach(a => {
+    const file = (a.getAttribute('href').split('#')[0].split('/').pop() || '').toLowerCase();
+    if (file && file === here) {
+      a.classList.add('active');
+      const menu = a.closest('.nav-item.dropdown');
+      if (menu) menu.querySelector('.dropdown-toggle')?.classList.add('active');
+    }
+  });
+}
+</script>

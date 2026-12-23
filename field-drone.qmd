@@ -79,7 +79,7 @@ During my MS, I did fieldwork in an old-growth bald cypress forest: scanning kne
 
 From April to June 2021, I was a Research Assistant to Dr. Olanrewaju Lawal (Department of Geography and Planning, University of Port Harcourt) on a TETFund-funded project. I pre-selected field locations, organized daily field activities, and compiled the field results. Using portable environmental sensors, we measured **heavy metals** and **atmospheric and climatic conditions** at many locations across the Lagos metropolitan area.
 
-::: {.gallery}
+::: {.carousel}
 ![Carrying the sensor equipment between sampling locations](images/fieldwork/lagos-sensing/field-sensing-2.jpg){group="lagos-sensing"}
 
 ![The environmental sensor kit](images/fieldwork/lagos-sensing/sensor-kit.jpg){group="lagos-sensing"}
@@ -91,12 +91,11 @@ From April to June 2021, I was a Research Assistant to Dr. Olanrewaju Lawal (Dep
 
 Practice flights at Dorothea Dix Park.
 
-::: {.gallery}
+::: {.carousel}
 ![Flying the drone at Dix Park](images/drone/dix-park-flying.jpg){group="dix-park"}
 
 ![The drone ready for takeoff](images/drone/dix-park-drone.jpg){group="dix-park"}
 
-::: {.photo-slot}
-**Photo:** Aerial view of Dix Park<br><span class="slot-file">images/drone/dix-park-aerial-1.jpg</span>
-:::
+<!-- To add an aerial photo, save it as images/drone/dix-park-aerial-1.jpg and add a line like:
+![Aerial view of Dix Park](images/drone/dix-park-aerial-1.jpg){group="dix-park"} -->
 :::

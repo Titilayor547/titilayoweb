@@ -61,8 +61,8 @@ I like building full pipelines. That means multi-sensor preprocessing and cloud 
 ## Education
 
 - **PhD, Geospatial Analytics**, North Carolina State University. Expected 2027
-- **MS, Forestry**, North Carolina State University. Field data and mobile LiDAR to estimate biomass and carbon in a forested wetland
-- **BS, Geography & Planning**, Lagos State University, Nigeria
+- **MS, Forestry (Forest Biometrics), Minor in GIS**, North Carolina State University. Thesis: [*Carbon estimation of old-growth bald cypress knees using mobile LiDAR*](research.qmd#carbon-in-old-growth-bald-cypress-knees-ms)
+- **BS, Geography & Planning**, Lagos State University, Nigeria. Thesis: [*The Effect of Climate Change on Food Crop Production in Lagos State*](research.qmd#climate-change-food-crop-production-in-lagos)
 
 ## Certifications
 
@@ -84,7 +84,7 @@ When I'm not mapping forests, you'll find me on the water, crocheting, or explor
 ::: {.hobby-card}
 ![](images/life/kayak-1.jpg){fig-alt="Titilayo kayaking"}
 
-**Kayaking**<br>Add a line about your kayaking.
+**Kayaking**
 :::
 
 ::: {.hobby-card}

@@ -7,7 +7,7 @@ $body-color: #d9dfe0;
 $primary: #5fb8b4;          // estuary teal accent
 $secondary: #9fb28f;        // marsh green
 $link-color: #74c7c2;
-$link-hover-color: #a8e0dc;
+$link-hover-color: #f2b544;
 $headings-color: #efe6d2;   // warm sand
 $text-muted: #93a3a8;
 $border-color: rgba(255,255,255,.10);
@@ -88,7 +88,7 @@ strong { color: #eef2f2; }
 .site-footer ul { list-style: none; padding: 0; margin: 0; }
 .site-footer li { margin-bottom: .5rem; }
 .site-footer a { color: #aebabd; text-decoration: none; }
-.site-footer a:hover { color: #74c7c2; }
+.site-footer a:hover { color: #f2b544; }
 .site-footer .bi { color: #74c7c2; margin-right: .55rem; width: 1rem; display: inline-block; }
 .site-footer .footer-bottom {
   border-top: 1px solid rgba(255,255,255,.07); text-align: center;
@@ -288,4 +288,30 @@ section[id], h2[id], h3[id] { scroll-margin-top: 90px; }
   #navbarCollapse { justify-content: center; }
   #navbarCollapse .navbar-nav.me-auto { margin-left: auto !important; margin-right: auto !important; }
   #navbarCollapse .navbar-nav .nav-link { padding-left: 1rem !important; padding-right: 1rem !important; }
+}
+
+/* Hover cues: gold means clickable */
+.highlights a { transition: border-color .2s, background .2s, transform .2s, box-shadow .2s; }
+.highlights a:hover { border-color: #f2b544 !important; background: #1a2c32 !important; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+.highlights a:hover strong { color: #ffd27a; }
+.about-link[href*="subject=CV"]:hover { background: #f2b544 !important; color: #0e171b !important; }
+@media (prefers-reduced-motion: reduce) { .highlights a:hover { transform: none; } }
+
+/* Top menu: items grow slightly and get a teal line on hover; the current page keeps the line */
+@media (min-width: 992px) {
+  #navbarCollapse .navbar-nav .nav-link { position: relative; display: inline-block; transition: transform .18s ease; transform-origin: center; }
+  #navbarCollapse .navbar-nav .nav-link::before {
+    content: ""; position: absolute; left: 1rem; right: 1rem; bottom: .1rem; height: 3px;
+    background: #74c7c2; border-radius: 2px; transform: scaleX(0); transform-origin: center; transition: transform .2s ease;
+  }
+  #navbarCollapse .navbar-nav .nav-link:hover, #navbarCollapse .navbar-nav .nav-link:focus-visible { transform: scale(1.13); }
+  #navbarCollapse .navbar-nav .nav-link:hover::before,
+  #navbarCollapse .navbar-nav .nav-link:focus-visible::before,
+  #navbarCollapse .navbar-nav .nav-link.active::before { transform: scaleX(1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #navbarCollapse .navbar-nav .nav-link:hover, #navbarCollapse .navbar-nav .nav-link:focus-visible { transform: none; }
+}
+@media (min-width: 992px) {
+  #navbarCollapse .nav-item.dropdown:has(.dropdown-item.active) > .nav-link::before { transform: scaleX(1); }
 }
